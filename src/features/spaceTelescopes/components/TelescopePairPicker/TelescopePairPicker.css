@@ -1,0 +1,20 @@
+.pair-picker { display:grid; gap:.9rem; }
+.pair-picker__presets { display:flex; flex-wrap:wrap; gap:.5rem; }
+.pair-picker__presets button { --a:#78aaff; --b:#78aaff; display:inline-flex; align-items:center; gap:.55rem; border:1px solid #293451; background:#0e1424; color:#aebbd5; padding:.55rem .9rem; font-size:.84rem; font-weight:700; cursor:pointer; transition:border-color .15s ease, color .15s ease, background .15s ease; }
+.pair-picker__presets button:hover { color:#fff; border-color:#405681; }
+.pair-picker__presets button.is-active { color:#fff; background:linear-gradient(90deg,color-mix(in srgb,var(--a) 16%,#0e1424),color-mix(in srgb,var(--b) 16%,#0e1424)); border-color:color-mix(in srgb,var(--a) 50%,var(--b)); }
+.pair-picker__dots { display:inline-flex; }
+.pair-picker__dots i { width:.7rem; height:.7rem; border-radius:50%; background:var(--a); border:2px solid #070a12; }
+.pair-picker__dots i + i { margin-left:-.3rem; background:var(--b); }
+
+.pair-picker__selects { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; }
+.pair-picker__field-wrap { position:relative; display:flex; align-items:flex-end; gap:.6rem; min-width:0; }
+.pair-picker__field { flex:1; display:grid; gap:.3rem; min-width:0; color:#8996b2; font-size:.68rem; text-transform:uppercase; letter-spacing:.08em; }
+.pair-picker__field select { width:100%; min-width:0; border:1px solid #293451; background:#070a12; color:#fff; padding:.6rem .6rem; font-size:.88rem; text-transform:none; letter-spacing:0; }
+.pair-picker__swap { flex:none; width:2.6rem; height:2.6rem; border:1px solid #405681; background:#0e1424; color:#dbe4f5; font-size:1.1rem; cursor:pointer; }
+.pair-picker__swap:hover { border-color:#78aaff; color:#fff; }
+.pair-picker button:focus-visible, .pair-picker select:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+
+@media (max-width:640px) {
+  .pair-picker__selects { grid-template-columns:1fr; }
+}

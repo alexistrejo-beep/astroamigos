@@ -1,0 +1,7 @@
+.sky-id-helper { display:grid; gap:.65rem; border:1px solid #1f2a45; border-radius:14px; background:#0b1020; padding:1rem; align-self:start; }
+.sky-id-helper h2 { margin:0; }
+.sky-id-helper label { display:grid; gap:.25rem; color:#9baac7; font-size:.72rem; }
+.sky-id-helper select { border:1px solid #293451; background:#070b19; color:#edf4ff; padding:.55rem; }
+.sky-id-helper__result { border-left:3px solid #78aaff; background:#11182b; padding:.6rem .75rem; }
+.sky-id-helper__result p { margin:.35rem 0 0; color:#c8d5ec; font-size:.82rem; line-height:1.5; }
+.sky-id-helper button { border:1px solid #78aaff; background:transparent; color:#dce8ff; border-radius:8px; padding:.5rem; }

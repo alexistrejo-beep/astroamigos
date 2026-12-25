@@ -1,0 +1,10 @@
+.sky-guide { background:#0b1022; border:1px solid rgba(158,179,221,.16); padding:1.5rem; align-self:start; }
+.sky-guide h2 { margin:.3rem 0 .5rem; font-size:1.65rem; }
+.sky-guide__intro { color:#8996b2; line-height:1.5; font-size:.84rem; }
+.sky-guide__fields { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; margin-top:1.25rem; }
+.sky-guide__fields label { display:grid; gap:.35rem; color:#8996b2; font-size:.72rem; }
+.sky-guide__fields select,.sky-guide__fields input { width:100%; border:1px solid #293451; background:#070b19; color:#fff; padding:.65rem; }
+.sky-guide__fields label:last-child { grid-column:1/-1; }
+.sky-guide__result { margin-top:1.25rem; border-left:2px solid #78aaff; background:#080d1d; padding:.9rem 1rem; }
+.sky-guide__result span { color:#78aaff; text-transform:uppercase; letter-spacing:.12em; font:700 .62rem "SFMono-Regular",Consolas,monospace; }
+.sky-guide__result p { color:#c6d1e6; line-height:1.5; margin:.55rem 0 0; font-size:.85rem; }

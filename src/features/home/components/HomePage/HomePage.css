@@ -1,0 +1,4 @@
+.home { display: block; }
+
+/* Botón solidario de colectas de telescopios */
+.home__donate { display: flex; justify-content: center; margin: 1.5rem 0 2.5rem; }

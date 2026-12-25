@@ -1,0 +1,12 @@
+.photo-upload { display:grid; gap:.35rem; }
+.photo-upload__row { display:flex; flex-wrap:wrap; align-items:flex-end; gap:.5rem; }
+.photo-upload__select { display:grid; gap:.2rem; color:#8996b2; font-size:.66rem; text-transform:uppercase; letter-spacing:.06em; }
+.photo-upload__select select { border:1px solid #293451; background:#070b19; color:#fff; padding:.45rem .5rem; font-size:.8rem; }
+.photo-upload__button { border:1px solid var(--accent,#78aaff); background:var(--accent,#78aaff); color:#061022; padding:.5rem .9rem; font-size:.78rem; font-weight:800; cursor:pointer; }
+.photo-upload__button:hover:not(:disabled) { filter:brightness(1.12); }
+.photo-upload__button:disabled { opacity:.6; cursor:wait; }
+.photo-upload__check { display:inline-flex; align-items:center; gap:.4rem; color:#aebbd5; font-size:.74rem; cursor:pointer; }
+.photo-upload__check input { accent-color:var(--accent,#78aaff); }
+.photo-upload__message { min-height:1rem; margin:0; font-size:.72rem; color:#8996b2; }
+.photo-upload__message--ok { color:#7fd4a8; }
+.photo-upload__message--error { color:#ffb4a8; }

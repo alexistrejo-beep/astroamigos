@@ -1,0 +1,106 @@
+.moon-today {
+  display: grid;
+  gap: 1rem;
+  padding: 1.4rem;
+  border: 1px solid rgba(255, 216, 138, .22);
+  border-radius: 20px;
+  background:
+    radial-gradient(60% 80% at 15% 10%, rgba(255, 236, 190, .08), transparent 60%),
+    radial-gradient(50% 70% at 100% 0%, rgba(120, 170, 255, .1), transparent 60%),
+    linear-gradient(150deg, #121a31, #0a0f20 70%);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .28), inset 0 1px rgba(255, 255, 255, .03);
+}
+.moon-today--state { color: #b9c6df; }
+.moon-today__header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.moon-today__kicker { margin: 0; color: #ffd88a; font-size: .74rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.moon-today__header h2 { margin: .2rem 0 .3rem; font-size: clamp(1.6rem, 3.2vw, 2.3rem); color: #fff7e2; }
+.moon-today__date { margin: 0; color: #a9b8d6; font-variant-numeric: tabular-nums; }
+
+.moon-today__kids-toggle {
+  display: inline-flex; align-items: center; gap: .5rem;
+  min-height: 44px; padding: 0 1rem;
+  border: 1px solid rgba(119, 215, 168, .45); border-radius: 999px;
+  background: rgba(20, 44, 40, .6); color: #c9f3df; font-weight: 700; cursor: pointer;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+.moon-today__kids-toggle:hover { border-color: #77d7a8; transform: translateY(-1px); }
+.moon-today__kids-toggle.is-on { background: linear-gradient(135deg, #77d7a8, #5cc2d6); color: #06201a; border-color: transparent; }
+.moon-today__kids-toggle:focus-visible { outline: 2px solid #77d7a8; outline-offset: 3px; }
+
+.moon-today__hero { display: grid; grid-template-columns: minmax(240px, 300px) minmax(0, 1fr); gap: 1.2rem; align-items: center; }
+.moon-today__visual { display: grid; justify-items: center; gap: .8rem; }
+.moon-today__stepper { display: flex; gap: .4rem; }
+.moon-today__stepper button {
+  min-height: 38px; padding: 0 .8rem; border-radius: 10px;
+  border: 1px solid rgba(160, 181, 224, .28); background: rgba(20, 28, 51, .9); color: #dbe6ff;
+  font-weight: 700; cursor: pointer; transition: border-color .2s ease, transform .2s ease;
+}
+.moon-today__stepper button:hover:not(:disabled) { border-color: #78aaff; transform: translateY(-1px); }
+.moon-today__stepper button:disabled { opacity: .45; cursor: default; }
+.moon-today__stepper button:focus-visible { outline: 2px solid #78aaff; outline-offset: 2px; }
+
+.moon-today__facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; margin: 0; }
+.moon-today__fact {
+  display: grid; align-content: start; gap: .25rem; padding: .85rem 1rem;
+  border: 1px solid rgba(158, 179, 221, .16); border-radius: 14px; background: rgba(9, 14, 30, .7);
+}
+.moon-today__fact dt { color: #8fa2c6; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.moon-today__fact dd { margin: 0; color: #eef3ff; font-weight: 750; font-variant-numeric: tabular-nums; }
+.moon-today__fact small { color: #a9b8d6; font-variant-numeric: tabular-nums; }
+.moon-today__fact--big { align-content: center; background: radial-gradient(circle at 50% 0%, rgba(255, 216, 138, .16), rgba(9, 14, 30, .75) 70%); border-color: rgba(255, 216, 138, .3); }
+.moon-today__fact--big dd { font-size: 2.6rem; color: #ffe7b0; line-height: 1; }
+.moon-today__bar { display: block; height: 8px; border-radius: 99px; background: rgba(255, 255, 255, .08); overflow: hidden; }
+.moon-today__bar i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #8fa3d6, #ffe7b0); }
+.moon-today__fact--wide { grid-column: span 2; }
+.moon-today__fact--full { grid-column: 1 / -1; }
+.moon-today__fact.is-super { border-color: rgba(255, 216, 138, .45); }
+.moon-today__badge { margin-left: .35rem; padding: .1rem .45rem; border-radius: 99px; background: #ffd88a; color: #241a05; font-size: .66rem; letter-spacing: .04em; }
+.moon-today__fact--rojo { border-left: 4px solid #ff6f78; }
+.moon-today__fact--amarillo { border-left: 4px solid #edc66b; }
+.moon-today__fact--verde { border-left: 4px solid #62d89a; }
+
+.moon-today__kids {
+  display: flex; gap: 1rem; align-items: flex-start; padding: 1rem 1.2rem;
+  border: 1px dashed rgba(119, 215, 168, .55); border-radius: 16px; background: rgba(18, 44, 40, .45);
+}
+.moon-today__kids-icon { font-size: 2.2rem; line-height: 1; }
+.moon-today__kids h3 { margin: 0 0 .3rem; color: #c9f3df; }
+.moon-today__kids p { margin: 0 0 .3rem; color: #e2f6ec; line-height: 1.5; }
+.moon-today__kids-fun { color: #ffe7b0 !important; }
+
+.moon-today__subtitle { margin: .4rem 0 0; font-size: 1.05rem; color: #dbe6ff; }
+.moon-today__look { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.moon-today__look article {
+  padding: .95rem 1rem; border: 1px solid rgba(158, 179, 221, .16); border-radius: 14px;
+  background: linear-gradient(160deg, rgba(20, 28, 51, .85), rgba(10, 15, 30, .85));
+  transition: border-color .2s ease, transform .2s ease;
+}
+.moon-today__look article:hover { border-color: rgba(120, 170, 255, .4); transform: translateY(-2px); }
+.moon-today__look article > span { font-size: 1.3rem; }
+.moon-today__look h4 { margin: .3rem 0 .3rem; color: #ffd88a; font-size: .9rem; }
+.moon-today__look p { margin: 0; color: #c8d3ea; font-size: .9rem; line-height: 1.5; }
+
+.moon-today__stages { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.moon-today__stages li {
+  display: grid; justify-items: center; gap: .35rem; padding: .6rem .3rem; text-align: center;
+  border: 1px solid rgba(158, 179, 221, .12); border-radius: 12px; background: rgba(9, 14, 30, .55);
+  color: #9fb0d1; font-size: .72rem; line-height: 1.2;
+}
+.moon-today__stages li.is-current { border-color: #ffd88a; background: rgba(255, 216, 138, .1); color: #fff3d6; box-shadow: 0 0 0 1px rgba(255, 216, 138, .4), 0 0 18px rgba(255, 216, 138, .15); }
+.moon-today__note { margin: 0; color: #7f8bab; font-size: .78rem; }
+
+@media (max-width: 980px) {
+  .moon-today__hero { grid-template-columns: 1fr; }
+  .moon-today__look { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .moon-today__stages { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .moon-today { padding: 1rem; }
+  .moon-today__facts, .moon-today__look { grid-template-columns: 1fr 1fr; }
+  .moon-today__fact--big, .moon-today__fact--wide, .moon-today__fact--dist { grid-column: 1 / -1; }
+  .moon-today__look { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .moon-today__kids-toggle, .moon-today__stepper button, .moon-today__look article { transition: none; }
+  .moon-today__kids-toggle:hover, .moon-today__stepper button:hover:not(:disabled), .moon-today__look article:hover { transform: none; }
+}

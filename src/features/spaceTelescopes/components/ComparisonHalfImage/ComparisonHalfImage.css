@@ -1,0 +1,5 @@
+.comparison-half { position:absolute; inset:0; overflow:hidden; background:#050816; }
+.comparison-half img { position:absolute; top:0; width:200%; height:100%; max-width:none; object-fit:fill; user-select:none; -webkit-user-drag:none; pointer-events:none; }
+/* Zoom leve centrado en la mitad visible: oculta la línea divisoria central y el marco exterior de la imagen original. */
+.comparison-half--left img { left:0; transform:scale(1.025); transform-origin:25% 50%; }
+.comparison-half--right img { left:-100%; transform:scale(1.025); transform-origin:75% 50%; }

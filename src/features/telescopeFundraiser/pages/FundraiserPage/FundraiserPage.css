@@ -1,0 +1,35 @@
+.fundraiser-page { display:grid; gap:1.2rem; }
+.fundraiser-page__header { position:relative; display:grid; gap:.8rem; }
+.fundraiser-page__header::after { content:""; position:absolute; right:0; top:-1rem; width:min(360px,45%); aspect-ratio:1; pointer-events:none; background:radial-gradient(circle,rgba(255,216,138,.12),rgba(184,156,255,.08) 40%,transparent 70%); filter:blur(10px); z-index:-1; }
+.fundraiser-page__header h1 { margin:0; font-size:clamp(2.6rem,6.5vw,5.6rem); letter-spacing:-.05em; line-height:.92; }
+.fundraiser-page__intro { margin:0; max-width:680px; color:#9baac7; line-height:1.6; }
+.fundraiser-page.is-kids .fundraiser-page__intro { color:#ffe7c2; font-size:1.08rem; }
+.fundraiser-page__toolbar { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; }
+.fundraiser-page__create { border:0; border-radius:999px; padding:.7rem 1.25rem; background:linear-gradient(135deg,#ffd88a,#ffb36b); color:#1a1205; font-weight:800; cursor:pointer; box-shadow:0 8px 24px rgba(255,179,107,.2); }
+.fundraiser-page__create:disabled { opacity:.55; cursor:progress; }
+.fundraiser-page__kids { display:inline-flex; border:1px solid #293451; border-radius:999px; overflow:hidden; }
+.fundraiser-page__kids button { border:0; background:#0e1424; color:#aebbd5; padding:.55rem .9rem; font-size:.78rem; font-weight:700; cursor:pointer; }
+.fundraiser-page__kids button.is-active { background:#dbe4f5; color:#070a12; }
+.fundraiser-page button:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+.fundraiser-page__safety { margin:0; max-width:760px; padding:.7rem .9rem; border:1px solid rgba(255,216,138,.3); border-left-width:3px; border-radius:10px; background:rgba(255,216,138,.06); color:#f3e2bd; font-size:.84rem; line-height:1.55; }
+.fundraiser-page__safety em { font-style:normal; font-weight:700; color:#ffd88a; }
+.fundraiser-page__totals { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.6rem; margin:0; }
+.fundraiser-page__totals div { padding:.7rem .85rem; border:1px solid #1f2a45; border-radius:12px; background:#0e1424; min-width:0; }
+.fundraiser-page__totals dt { color:#65718d; font-size:.64rem; text-transform:uppercase; letter-spacing:.1em; }
+.fundraiser-page__totals dd { margin:.2rem 0 0; color:#fff; font-size:1.15rem; font-weight:800; overflow-wrap:anywhere; }
+.fundraiser-page__sync { display:flex; flex-wrap:wrap; gap:.4rem; align-items:baseline; margin:0; color:#8996b2; font-size:.76rem; }
+.fundraiser-page__sync.is-cloud { color:#8fe3b4; }
+.fundraiser-page__sync em { color:#ffcf7a; font-style:normal; }
+.fundraiser-page__alert { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.6rem; }
+.fundraiser-page__alert p { margin:0; }
+.fundraiser-page__alert button, .fundraiser-page__reset { border:1px solid #405681; border-radius:999px; background:transparent; color:#dbe4f5; padding:.4rem .85rem; font-size:.76rem; cursor:pointer; }
+.fundraiser-page__layout { display:grid; grid-template-columns:minmax(280px,380px) minmax(0,1fr); gap:1.2rem; align-items:start; }
+.fundraiser-page__list { display:grid; gap:.75rem; }
+.fundraiser-page__cards { display:grid; gap:.6rem; }
+.fundraiser-page__reset { justify-self:start; color:#8996b2; }
+.fundraiser-page__detail { min-width:0; }
+@media (max-width:1100px) {
+  .fundraiser-page__layout { grid-template-columns:1fr; }
+  .fundraiser-page__cards { grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); }
+}
+@media (max-width:700px) { .fundraiser-page__totals { grid-template-columns:repeat(2,minmax(0,1fr)); } .fundraiser-page__cards { grid-template-columns:1fr; } }

@@ -1,0 +1,17 @@
+.day-detail { border: 1px solid rgba(160, 181, 224, 0.15); border-radius: 18px; background: rgba(8, 12, 30, 0.85); padding: 1.2rem; }
+.day-detail--empty { color: #8793af; font-size: 0.9rem; }
+.day-detail .eyebrow { margin: 0; text-transform: uppercase; }
+.day-detail__head { display: flex; align-items: center; gap: 1rem; margin: 0.8rem 0; }
+.day-detail__head h2 { margin: 0; font-size: 1.5rem; }
+.day-detail__head span { color: #9baac7; font-size: 0.85rem; }
+.day-detail__event { margin: 0 0 0.8rem; padding: 0.55rem 0.75rem; border-radius: 10px; background: rgba(255, 207, 90, 0.08); color: #ffe3a1; font-size: 0.86rem; }
+.day-detail__table { width: 100%; border-collapse: collapse; font-size: 0.78rem; }
+.day-detail__table th, .day-detail__table td { padding: 0.5rem 0.4rem; border-top: 1px solid rgba(160, 181, 224, 0.12); }
+.day-detail__table th { text-align: left; color: #65718d; font-weight: 500; }
+.day-detail__table td { text-align: right; color: #edf4ff; }
+.day-detail__hint { margin: 0.8rem 0 0; font-size: 0.74rem; color: #65718d; line-height: 1.45; }
+.day-detail__guide { margin-top: 1.1rem; border-top: 1px solid #293451; padding-top: .8rem; }
+.day-detail__guide h3 { margin: 0 0 .45rem; font-size: .8rem; color: #78aaff; }
+.day-detail__guide p { color: #c7d2ea; font-size: .76rem; line-height: 1.45; }
+.day-detail__sources { display: grid; gap: .45rem; margin-top: .9rem; }
+.day-detail__sources a { color: #78aaff; font-size: .7rem; line-height: 1.35; }

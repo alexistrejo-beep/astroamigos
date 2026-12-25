@@ -1,0 +1,17 @@
+.dedication-wall { display:grid; gap:.8rem; border-top:1px solid #1f2a45; padding-top:1rem; }
+.dedication-wall form { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; }
+.dedication-wall label { display:grid; gap:.3rem; color:#9baac7; font-size:.72rem; }
+.dedication-wall label:last-of-type { grid-column:1/-1; }
+.dedication-wall input,.dedication-wall select,.dedication-wall textarea { width:100%; border:1px solid #293451; background:#070b19; color:#fff; padding:.55rem; }
+.dedication-wall textarea { resize:vertical; }
+.dedication-wall label small { justify-self:end; }
+.dedication-wall form button { justify-self:start; border:0; border-radius:8px; background:#78aaff; color:#061022; font-weight:800; padding:.55rem .8rem; }
+.dedication-wall__notice { grid-column:1/-1; margin:0; color:#8fe3b4; }
+.dedication-wall__empty { color:#8996b2; font-style:italic; }
+.dedication-wall__messages { display:grid; gap:.55rem; }
+.dedication-wall__messages article { border:1px solid #1f2a45; border-radius:10px; background:#0b1020; padding:.65rem .75rem; }
+.dedication-wall__messages article p { display:flex; flex-wrap:wrap; gap:.5rem; margin:0; }
+.dedication-wall__messages article p span { color:#78aaff; }
+.dedication-wall__messages blockquote { margin:.35rem 0; color:#dbe4f5; }
+.dedication-wall__messages small { color:#8996b2; }
+@media(max-width:600px){.dedication-wall form{grid-template-columns:1fr}.dedication-wall label:last-of-type{grid-column:auto}}

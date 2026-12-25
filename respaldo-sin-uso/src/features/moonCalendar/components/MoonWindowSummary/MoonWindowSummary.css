@@ -1,0 +1,52 @@
+.astro-hub-summary { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.astro-hub-summary__dates { grid-column:1/-1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) 170px; gap:.8rem; }
+.astro-hub-summary__dates article,.astro-hub-summary__dates aside,.astro-hub-summary__panel,.astro-hub-summary__learn {
+  border:1px solid rgba(158,179,221,.18);
+  background:linear-gradient(145deg,#141c33 0%,#0e1424 68%,#0b1020 100%);
+  border-radius:18px;
+  padding:1.25rem 1.35rem;
+  box-shadow:0 14px 32px rgba(0,0,0,.22), inset 0 1px rgba(255,255,255,.025);
+  transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+.astro-hub-summary__dates article:hover,.astro-hub-summary__dates aside:hover,.astro-hub-summary__panel:hover,.astro-hub-summary__learn:hover {
+  border-color:rgba(120,170,255,.32);
+  box-shadow:0 16px 36px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.035);
+  transform:translateY(-2px);
+}
+.astro-hub-summary__dates article.is-current { border-color:#78aaff; }
+.astro-hub-summary__dates article>span,.astro-hub-summary__kicker { color:#91a9da; font-size:.72rem; text-transform:uppercase; font-weight:800; }
+.astro-hub-summary__dates h2 { text-transform:capitalize; font-size:1.05rem; }
+.astro-hub-summary dl { display:grid; gap:.55rem; }
+.astro-hub-summary dl div { display:grid; gap:.15rem; border-bottom:1px solid rgba(158,179,221,.15); padding-bottom:.45rem; }
+.astro-hub-summary dt { color:#91a0ba; font-size:.73rem; }
+.astro-hub-summary dd { margin:0; font-family:Consolas,monospace; font-weight:800; }
+.astro-hub-summary__dates aside { display:grid; align-content:center; text-align:center; }
+.astro-hub-summary__dates aside strong { color:#77d7a8; font-size:1.35rem; }
+.astro-hub-summary__learn { grid-column:1/-1; border-left:4px solid #77d7a8; }
+.astro-hub-summary__traffic { display:flex; gap:.3rem; }
+.astro-hub-summary__traffic i { width:.7rem; height:.7rem; border-radius:50%; background:#384158; }
+.astro-hub-summary__traffic i.active:nth-child(1) { background:#ff6f78; }
+.astro-hub-summary__traffic i.active:nth-child(2) { background:#edc66b; }
+.astro-hub-summary__traffic i.active:nth-child(3) { background:#62d89a; }
+.traffic { display:inline-block; width:.72rem; height:.72rem; margin-left:.5rem; border-radius:50%; }
+.traffic--verde { background:#62d89a; }.traffic--amarillo { background:#edc66b; }.traffic--rojo { background:#ff6f78; }
+.astro-hub-summary__links { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:.6rem; }
+.astro-hub-summary__links button {
+  border:1px solid rgba(120,170,255,.48);
+  background:linear-gradient(180deg,#182544,#11182d);
+  color:#dbe8ff;
+  border-radius:11px;
+  padding:.72rem .95rem;
+  cursor:pointer;
+  box-shadow:0 7px 18px rgba(0,0,0,.18);
+  transition:border-color .18s ease,background .18s ease,transform .18s ease;
+}
+.astro-hub-summary__links button:hover { border-color:#78aaff; background:#1b2a50; transform:translateY(-1px); }
+@media (max-width:980px) { .astro-hub-summary__dates { grid-template-columns:1fr; } }
+@media (max-width:760px) { .astro-hub-summary { grid-template-columns:1fr; } .astro-hub-summary__dates,.astro-hub-summary__learn,.astro-hub-summary__links { grid-column:auto; } }
+@media (prefers-reduced-motion: reduce) {
+  .astro-hub-summary__dates article,.astro-hub-summary__dates aside,.astro-hub-summary__panel,.astro-hub-summary__learn,
+  .astro-hub-summary__links button { transition:none; }
+  .astro-hub-summary__dates article:hover,.astro-hub-summary__dates aside:hover,.astro-hub-summary__panel:hover,.astro-hub-summary__learn:hover,
+  .astro-hub-summary__links button:hover { transform:none; }
+}

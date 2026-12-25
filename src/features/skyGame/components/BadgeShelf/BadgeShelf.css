@@ -1,0 +1,15 @@
+.badge-shelf { border: 1px solid rgba(160, 181, 224, 0.16); border-radius: 16px; background: rgba(10, 15, 36, 0.85); padding: 1rem; }
+.badge-shelf header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.7rem; }
+.badge-shelf h2 { margin: 0; font-size: 1rem; }
+.badge-shelf header span { font-size: 0.7rem; color: #65718d; }
+.badge-shelf ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.6rem 0.3rem; }
+.badge-shelf li { display: grid; justify-items: center; gap: 0.3rem; text-align: center; }
+.badge-shelf__name { font-size: 0.58rem; color: #8793af; line-height: 1.2; }
+.badge-medal {
+  display: grid; place-items: center; border-radius: 50%;
+  color: var(--badge);
+  background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--badge) 35%, #0a0f24), #070a18 70%);
+  border: 2px solid var(--badge);
+  box-shadow: 0 0 14px color-mix(in srgb, var(--badge) 35%, transparent);
+}
+.badge-medal--locked { color: #3a4260; border-color: #262d45; background: #0a0d1c; box-shadow: none; filter: grayscale(1); }

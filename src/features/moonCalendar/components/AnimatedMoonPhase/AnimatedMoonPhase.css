@@ -1,0 +1,48 @@
+.animated-moon { margin: 0; display: grid; justify-items: center; gap: 0.7rem; }
+.animated-moon__stage {
+  position: relative;
+  width: var(--moon-size);
+  height: var(--moon-size);
+  display: grid;
+  place-items: center;
+}
+.animated-moon__stage svg { position: relative; display: block; overflow: visible; }
+
+/* Resplandor proporcional a la iluminación */
+.animated-moon__halo {
+  position: absolute;
+  inset: -22%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 246, 214, 0.34) 0%, rgba(190, 205, 255, 0.12) 38%, transparent 68%);
+  opacity: calc(0.12 + var(--glow) * 0.88);
+  transform: scale(calc(0.86 + var(--glow) * 0.16));
+  filter: blur(6px);
+  pointer-events: none;
+  transition: opacity 700ms ease, transform 700ms cubic-bezier(.65, 0, .35, 1);
+}
+
+/* Luz cenicienta: reflejo de la Tierra sobre la parte oscura, más visible en fases finas */
+.animated-moon__earthshine {
+  opacity: calc(var(--earthshine) * var(--earthshine) * 0.16);
+  transition: opacity 700ms ease;
+}
+
+/* Giro de 180° al cambiar de hemisferio */
+.animated-moon__disk {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.9s cubic-bezier(0.65, 0, 0.35, 1);
+}
+.animated-moon__disk.is-south { transform: rotate(180deg); }
+
+.animated-moon__caption { display: flex; gap: 0.9rem; font-size: 0.7rem; letter-spacing: 0.08em; color: #8793af; }
+.animated-moon__caption span:first-child { color: #fff6d6; }
+
+.animated-moon--still .animated-moon__disk { transition: none; }
+.animated-moon--still .animated-moon__halo,
+.animated-moon--still .animated-moon__earthshine { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .animated-moon__disk,
+  .animated-moon__halo,
+  .animated-moon__earthshine { transition: none; }
+}

@@ -1,0 +1,30 @@
+.spark {
+  margin-top: 3rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 2rem; align-items: center;
+  border: 1px solid rgba(160, 181, 224, 0.15); border-radius: 22px; padding: 2rem;
+  background: radial-gradient(circle at 85% 20%, rgba(120, 90, 255, 0.14), transparent 60%), rgba(8, 12, 30, 0.85);
+}
+.spark__intro h2 { margin: 0.3rem 0 0.5rem; font-size: 1.8rem; }
+.spark__intro p:not(.eyebrow) { color: #9baac7; line-height: 1.55; margin: 0; }
+.spark__button {
+  margin-top: 1.2rem; border: 0; border-radius: 999px; padding: 0.8rem 1.4rem; font-weight: 700;
+  background: linear-gradient(90deg, #ff9ad5, #78aaff); color: #050816;
+}
+.spark__button span { display: inline-block; transition: transform 0.4s; }
+.spark__button:hover span { transform: rotate(180deg) scale(1.2); }
+.spark__placeholder { display: grid; place-items: center; min-height: 220px; border: 1px dashed rgba(160, 181, 224, 0.2); border-radius: 16px; }
+.spark__placeholder span { font-size: 4rem; color: rgba(160, 181, 224, 0.2); font-weight: 800; }
+.spark__empty { color: #8793af; }
+.spark__card { border-left: 3px solid var(--obj); padding: 0.4rem 0 0.4rem 1.3rem; animation: spark-in 0.4s ease-out; }
+.spark__chip { font-size: 0.62rem; letter-spacing: 0.14em; color: var(--obj); }
+.spark__card h3 { margin: 0.3rem 0 0.6rem; font-size: 1.6rem; }
+.spark__card > p { margin: 0; color: #dbe3f5; line-height: 1.6; }
+.spark__card dl { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; margin: 1rem 0 0; font-size: 0.75rem; }
+.spark__card dt { color: #65718d; }
+.spark__card dd { margin: 0.1rem 0 0; color: #fff; }
+.spark__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin-top: 1.2rem; }
+.spark__actions button { border: 0; border-radius: 10px; background: #78aaff; color: #050816; font-weight: 700; padding: 0.55rem 1rem; }
+.spark__actions button.ghost { background: transparent; color: #dbe6ff; border: 1px solid rgba(160, 181, 224, 0.3); }
+.spark__actions a { color: #9fc2ff; font-size: 0.82rem; }
+@keyframes spark-in { from { opacity: 0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) { .spark__card { animation: none; } }
+@media (max-width: 860px) { .spark { grid-template-columns: 1fr; padding: 1.4rem; } }

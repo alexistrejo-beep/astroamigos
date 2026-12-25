@@ -1,0 +1,112 @@
+/* Botón solidario — fondo nocturno con acento dorado cálido (contraste AA sobre #070a12) */
+.donation-button {
+  --db-gold: #ffd88a;
+  --db-amber: #ffb36b;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  flex: none;
+  border: 1px solid rgba(255, 216, 138, .55);
+  border-radius: 999px;
+  background:
+    radial-gradient(120% 140% at 0% 0%, rgba(255, 216, 138, .2), transparent 60%),
+    linear-gradient(135deg, #1a1530, #0e1424 70%);
+  color: #fff3d6;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+  isolation: isolate;
+  overflow: hidden;
+  box-shadow: 0 0 0 0 rgba(255, 216, 138, 0), 0 6px 18px rgba(255, 179, 107, .12);
+  transition: border-color .2s ease, box-shadow .25s ease, transform .2s ease, background .2s ease;
+}
+/* brillo que recorre el botón */
+.donation-button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 236, 190, .22) 50%, transparent 65%);
+  transform: translateX(-120%);
+  animation: donation-button-shine 5.5s ease-in-out infinite 1.5s;
+}
+.donation-button:hover {
+  border-color: var(--db-gold);
+  box-shadow: 0 0 0 3px rgba(255, 216, 138, .14), 0 10px 26px rgba(255, 179, 107, .22);
+  transform: translateY(-1px);
+}
+.donation-button:active { transform: translateY(0); }
+.donation-button:focus-visible {
+  outline: 3px solid var(--db-gold);
+  outline-offset: 3px;
+}
+.donation-button.is-active {
+  background: linear-gradient(135deg, var(--db-gold), var(--db-amber));
+  color: #1a1205;
+  border-color: transparent;
+}
+.donation-button.is-active .donation-button__icon svg { color: #1a1205; }
+.donation-button.is-active .donation-button__text small { color: #3a2a10; }
+
+.donation-button__icon { display: grid; place-items: center; flex: none; }
+.donation-button__icon svg { width: 100%; height: 100%; color: var(--db-gold); overflow: visible; }
+.donation-button__scope rect { fill: currentColor; }
+.donation-button__scope path { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.donation-button__star { fill: #fff; transform-origin: 26px 5px; animation: donation-button-twinkle 2.8s ease-in-out infinite; }
+.donation-button__heart { fill: #ff8fa3; }
+.donation-button.is-active .donation-button__heart { fill: #b3243f; }
+.donation-button.is-active .donation-button__star { fill: #1a1205; }
+
+.donation-button__text { display: grid; text-align: left; line-height: 1.15; }
+.donation-button__arrow { transition: transform .2s ease; }
+.donation-button:hover .donation-button__arrow { transform: translateX(3px); }
+
+/* Variante barra superior */
+.donation-button--nav { padding: .42rem .85rem .42rem .5rem; font-size: .82rem; white-space: nowrap; }
+.donation-button--nav .donation-button__icon { width: 1.6rem; height: 1.6rem; }
+.donation-button--nav .donation-button__arrow { display: none; }
+.topbar .donation-button--nav { align-self: center; }
+
+/* Variante destacada del inicio */
+.donation-button--hero {
+  width: min(720px, 100%);
+  padding: .9rem 1.4rem .9rem 1rem;
+  gap: .9rem;
+  border-radius: 18px;
+  font-size: 1rem;
+}
+.donation-button--hero .donation-button__icon {
+  width: 3rem;
+  height: 3rem;
+  padding: .45rem;
+  border-radius: 14px;
+  background: rgba(255, 216, 138, .1);
+  border: 1px solid rgba(255, 216, 138, .3);
+  box-sizing: border-box;
+}
+.donation-button--hero .donation-button__text { flex: 1; gap: .25rem; }
+.donation-button--hero strong { font-size: 1.08rem; color: #fff; }
+.donation-button--hero.is-active strong { color: #1a1205; }
+.donation-button--hero small { font-weight: 500; color: #e9d3a6; font-size: .86rem; }
+.donation-button--hero .donation-button__arrow { font-size: 1.3rem; color: var(--db-gold); }
+
+@keyframes donation-button-shine { 0%, 70% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
+@keyframes donation-button-twinkle { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(.7); } }
+
+@media (max-width: 1180px) {
+  .donation-button--nav .donation-button__long { display: none; }
+}
+@media (max-width: 760px) {
+  /* en móvil el botón se ubica junto a la marca, arriba de la barra de secciones */
+  .topbar:has(> .donation-button--nav) { flex-wrap: wrap; row-gap: .5rem; align-items: center; }
+  .topbar:has(> .donation-button--nav) > nav { order: 3; flex: 1 1 100%; min-width: 0; }
+  .topbar .donation-button--nav { order: 2; margin-left: auto; }
+  .donation-button--hero { padding: .8rem 1rem; }
+  .donation-button--hero small { font-size: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .donation-button, .donation-button__arrow { transition: none; }
+  .donation-button::after, .donation-button__star { animation: none; }
+  .donation-button:hover { transform: none; }
+}

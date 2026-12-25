@@ -1,0 +1,64 @@
+.discovery {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: flex-end;
+  padding: 14px;
+  background: linear-gradient(90deg, transparent 30%, rgba(2, 3, 10, 0.55));
+  animation: discovery-fade 0.25s ease-out;
+}
+.discovery__card {
+  width: min(440px, 100%);
+  max-height: 100%;
+  overflow-y: auto;
+  border: 1px solid rgba(160, 181, 224, 0.22);
+  border-radius: 18px;
+  background: rgba(8, 12, 30, 0.96);
+  padding: 1.2rem 1.2rem 0.9rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  animation: discovery-slide 0.3s ease-out;
+}
+.discovery__header { display: flex; gap: 1rem; align-items: center; }
+.discovery__glyph { width: 86px; height: 86px; display: grid; place-items: center; border-radius: 14px; background: radial-gradient(circle, #131b3d, #04060f); flex-shrink: 0; }
+.discovery__outcome { margin: 0; font-weight: 700; font-size: 0.85rem; }
+.discovery__outcome span { margin-left: 0.4rem; font-size: 0.72rem; color: #ffcf5a; }
+.discovery__outcome--mission { color: #6ef0b0; }
+.discovery__outcome--other { color: #ffcf5a; }
+.discovery__outcome--free { color: #78aaff; }
+.discovery__header h2 { margin: 0.15rem 0 0.35rem; font-size: 1.45rem; line-height: 1.15; }
+.discovery__chip { font-size: 0.62rem; letter-spacing: 0.14em; color: #9fc2ff; border: 1px solid rgba(120, 170, 255, 0.35); border-radius: 999px; padding: 2px 8px; }
+.discovery__notice { margin: 0.9rem 0 0; font-size: 0.85rem; color: #ffe3a1; background: rgba(255, 207, 90, 0.08); border-radius: 10px; padding: 0.55rem 0.7rem; }
+.discovery__section { margin-top: 0.95rem; }
+.discovery__section h3 { margin: 0 0 0.25rem; font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: #78aaff; }
+.discovery__section p { margin: 0; color: #dbe3f5; font-size: 0.92rem; line-height: 1.55; }
+.discovery__fact { border-left: 3px solid #ff9ad5; padding-left: 0.75rem; }
+.discovery__fact h3 { color: #ff9ad5; }
+.discovery__data { width: 100%; margin-top: 1rem; border-collapse: collapse; font-size: 0.76rem; }
+.discovery__data th, .discovery__data td { padding: 0.45rem 0.5rem; border-top: 1px solid rgba(160, 181, 224, 0.12); vertical-align: top; }
+.discovery__data th { text-align: left; color: #65718d; font-weight: 500; width: 44%; }
+.discovery__data td { color: #edf4ff; }
+.discovery__sources { display: flex; flex-wrap: wrap; gap: 0.35rem 0.8rem; margin-top: 0.85rem; font-size: 0.78rem; color: #65718d; }
+.discovery__sources a { color: #9fc2ff; }
+.discovery__log { display: flex; align-items: center; gap: 0.7rem; margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid rgba(160, 181, 224, 0.14); }
+.discovery__log p { flex: 1; margin: 0; font-size: 0.8rem; color: #9baac7; line-height: 1.4; }
+.discovery__log b { color: #fff; }
+.discovery__log button { border: 0; border-radius: 10px; background: #78aaff; color: #050816; font-weight: 700; padding: 0.6rem 0.9rem; white-space: nowrap; }
+.discovery__disclaimer { margin: 0.7rem 0 0; font-size: 0.7rem; color: #56617c; }
+@keyframes discovery-fade { from { opacity: 0; } }
+@keyframes discovery-slide { from { transform: translateX(24px); opacity: 0; } }
+@media (max-width: 640px) { .discovery { padding: 8px; background: rgba(2, 3, 10, 0.6); } }
+@media (prefers-reduced-motion: reduce) { .discovery, .discovery__card { animation: none; } }
+.discovery__outcome--progress { color: #6ef0b0; }
+.discovery__notice--ok { color: #c9ffe6; background: rgba(110, 240, 176, 0.08); }
+.discovery__badges { display: grid; gap: 0.5rem; margin-top: 0.9rem; }
+.discovery__badge {
+  display: flex; align-items: center; gap: 0.7rem; padding: 0.55rem 0.7rem; border-radius: 12px;
+  background: linear-gradient(90deg, rgba(255, 207, 90, 0.12), transparent); border: 1px solid rgba(255, 207, 90, 0.3);
+  animation: badge-pop 0.5s ease-out;
+}
+.discovery__badge span { display: grid; }
+.discovery__badge small { font-size: 0.6rem; letter-spacing: 0.14em; color: #ffcf5a; }
+.discovery__badge b { font-size: 0.95rem; }
+@keyframes badge-pop { 0% { transform: scale(0.9); opacity: 0; } 60% { transform: scale(1.03); } }
+@media (prefers-reduced-motion: reduce) { .discovery__badge { animation: none; } }

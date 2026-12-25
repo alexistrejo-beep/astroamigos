@@ -1,0 +1,16 @@
+.location-picker { border: 1px solid rgba(160, 181, 224, 0.16); border-radius: 16px; background: rgba(10, 15, 36, 0.85); padding: 0.9rem 1rem; display: grid; gap: 0.7rem; }
+.location-picker__current { display: flex; align-items: center; gap: 0.7rem; }
+.location-picker__icon { font-size: 1.4rem; color: #78aaff; }
+.location-picker__current div { display: grid; }
+.location-picker__current strong { font-size: 0.95rem; }
+.location-picker__current span { font-size: 0.7rem; color: #8793af; }
+.location-picker__controls { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.location-picker__controls button, .location-picker__controls select {
+  border: 1px solid rgba(120, 170, 255, 0.4); background: rgba(120, 170, 255, 0.1); color: #dbe6ff;
+  border-radius: 9px; padding: 0.45rem 0.75rem; font-size: 0.82rem;
+}
+.location-picker__controls select { background: #070b1c; flex: 1; min-width: 160px; }
+.location-picker__controls .ghost { background: transparent; border-color: rgba(160, 181, 224, 0.2); color: #8793af; }
+.location-picker__controls button:disabled { opacity: 0.6; }
+.location-picker__error { margin: 0; color: #ffb3b3; font-size: 0.8rem; }
+.location-picker__note { margin: 0; color: #56617c; font-size: 0.72rem; }

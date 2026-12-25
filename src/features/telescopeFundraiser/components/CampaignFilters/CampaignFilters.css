@@ -1,0 +1,13 @@
+.campaign-filters { display:grid; gap:.55rem; }
+.campaign-filters__search { display:flex; align-items:center; gap:.5rem; border:1px solid #293451; border-radius:10px; background:#070a12; padding:0 .7rem; }
+.campaign-filters__search span { color:#8996b2; }
+.campaign-filters__search input { flex:1; min-width:0; border:0; background:transparent; color:#fff; padding:.6rem 0; font-size:.9rem; outline:none; }
+.campaign-filters__search:focus-within { border-color:#78aaff; }
+.campaign-filters__row { display:flex; flex-wrap:wrap; gap:.5rem; }
+.campaign-filters__group { display:inline-flex; flex-wrap:wrap; border:1px solid #293451; border-radius:10px; overflow:hidden; }
+.campaign-filters__group button { border:0; border-right:1px solid #293451; background:#0e1424; color:#aebbd5; padding:.45rem .7rem; font-size:.76rem; font-weight:700; cursor:pointer; }
+.campaign-filters__group button:last-child { border-right:0; }
+.campaign-filters__group button:hover { color:#fff; }
+.campaign-filters__group button.is-active { background:#dbe4f5; color:#070a12; }
+.campaign-filters__group button:focus-visible { outline:2px solid #fff; outline-offset:-2px; }
+.campaign-filters__count { margin:0; color:#65718d; font-size:.72rem; }

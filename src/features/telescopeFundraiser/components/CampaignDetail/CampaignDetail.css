@@ -1,0 +1,27 @@
+.campaign-detail { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:1.4rem; align-items:start; padding:1.2rem; border:1px solid #1f2a45; border-radius:16px; background:linear-gradient(160deg,#0e1424,#070a12 70%); }
+.campaign-detail__visual { position:sticky; top:5.5rem; }
+.campaign-detail__info { display:grid; gap:.8rem; min-width:0; }
+.campaign-detail__tags { display:flex; flex-wrap:wrap; gap:.35rem; margin:0; }
+.campaign-detail__tags span { font:700 .62rem "SFMono-Regular",Consolas,monospace; text-transform:uppercase; letter-spacing:.07em; padding:.15rem .45rem; border-radius:4px; border:1px solid #293451; }
+.campaign-detail__tags .is-school { color:#78aaff; border-color:rgba(120,170,255,.4); }
+.campaign-detail__tags .is-child { color:#f7a8d8; border-color:rgba(247,168,216,.4); }
+.campaign-detail__tags .is-example { color:#ffcf7a; border-color:rgba(255,207,122,.4); cursor:help; }
+.campaign-detail h2 { margin:0; font-size:clamp(1.4rem,3vw,2rem); line-height:1.15; color:#fff; }
+.campaign-detail__facts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.5rem .9rem; margin:0; }
+.campaign-detail__facts div { min-width:0; }
+.campaign-detail__facts dt { color:#65718d; font-size:.64rem; text-transform:uppercase; letter-spacing:.1em; }
+.campaign-detail__facts dd { margin:.1rem 0 0; color:#dbe4f5; font-size:.88rem; overflow-wrap:anywhere; }
+.campaign-detail__facts dd small { color:#8996b2; }
+.campaign-detail__dream { margin:0; padding:.6rem .75rem; border-radius:10px; background:rgba(247,168,216,.07); border:1px solid rgba(247,168,216,.25); color:#f9d3ea; font-size:.9rem; }
+.campaign-detail__desc { margin:0; color:#c6d1e6; line-height:1.6; font-size:.92rem; }
+.campaign-detail__model { margin:0; color:#9baac7; font-size:.82rem; font-style:italic; }
+.campaign-detail__remove { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; padding-top:.4rem; border-top:1px solid #1f2a45; }
+.campaign-detail__remove button { border:1px solid #405681; background:transparent; color:#8996b2; padding:.35rem .7rem; border-radius:8px; font-size:.74rem; cursor:pointer; }
+.campaign-detail__remove button.is-confirm { border-color:#ffb4a7; color:#ffb4a7; }
+.campaign-detail__remove span { color:#ffb4a7; font-size:.76rem; }
+.campaign-detail button:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+@media (max-width:900px) {
+  .campaign-detail { grid-template-columns:1fr; }
+  .campaign-detail__visual { position:static; max-width:420px; width:100%; margin:0 auto; }
+}
+@media (max-width:480px) { .campaign-detail__facts { grid-template-columns:1fr; } .campaign-detail { padding:.9rem; } }

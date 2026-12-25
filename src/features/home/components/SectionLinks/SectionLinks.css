@@ -1,0 +1,15 @@
+.section-links { margin-top: 3rem; }
+.section-links h2 { font-size: 1.4rem; margin: 0 0 1rem; }
+.section-links__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.8rem; }
+.section-link {
+  display: grid; gap: 0.45rem; align-content: start; text-align: left;
+  border: 1px solid rgba(160, 181, 224, 0.15); border-radius: 16px;
+  background: rgba(10, 15, 36, 0.75); color: #edf4ff; padding: 1.1rem;
+  transition: transform 0.15s, border-color 0.15s;
+}
+.section-link:hover { transform: translateY(-3px); border-color: #78aaff; }
+.section-link__symbol { font-size: 1.5rem; color: #78aaff; line-height: 1; }
+.section-link strong { font-size: 1rem; }
+.section-link__desc { font-size: 0.84rem; color: #8793af; line-height: 1.5; }
+.section-link__status { margin-top: 0.3rem; font-size: 0.62rem; letter-spacing: 0.12em; color: #6ef0b0; }
+.section-link__status.soon { color: #65718d; }

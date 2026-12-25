@@ -1,0 +1,64 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Blinkingsystemfont, "Segoe UI", sans-serif;
+  color: #edf4ff;
+  background: #050816;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; background: #050816; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+
+body {
+  background:
+    radial-gradient(circle at 80% 10%, rgba(89, 96, 178, .16), transparent 28rem),
+    radial-gradient(circle at 12% 48%, rgba(32, 92, 133, .12), transparent 24rem),
+    #050816;
+}
+
+.mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ── Paleta nocturna AstroAmigos (aditiva: no reemplaza estilos existentes) ── */
+:root {
+  --night-bg: #070a12;
+  --night-surface: #0e1424;
+  --night-surface-2: #141c31;
+  --night-border: rgba(160, 181, 224, .16);
+  --night-text: #edf4ff;
+  --night-muted: #9baac7;
+  --night-accent: #78aaff;
+  --state-loading: #9eb8df;
+  --state-empty: #8996b2;
+  --state-error: #ffb4a7;
+  --state-success: #8fe3b4;
+}
+
+html { background-color: var(--night-bg); }
+body {
+  background:
+    radial-gradient(circle at 80% 10%, rgba(89, 96, 178, .16), transparent 28rem),
+    radial-gradient(circle at 12% 48%, rgba(32, 92, 133, .12), transparent 24rem),
+    var(--night-bg);
+}
+
+/* Números alineados en relojes, coordenadas, contadores y fechas */
+.tabular-nums, .mono, time { font-variant-numeric: tabular-nums; }
+
+/* Estados explícitos reutilizables: carga, vacío, error, éxito */
+.ui-state {
+  border: 1px solid var(--night-border);
+  background: var(--night-surface);
+  border-radius: 10px;
+  padding: .8rem 1rem;
+  margin: 0 0 1rem;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+.ui-state--loading { color: var(--state-loading); }
+.ui-state--empty { color: var(--state-empty); border-style: dashed; }
+.ui-state--error { color: var(--state-error); border-color: rgba(255, 140, 120, .35); }
+.ui-state--success { color: var(--state-success); border-color: rgba(120, 220, 170, .3); }
+.ui-state code { color: var(--night-text); font-size: .82rem; }

@@ -1,0 +1,4 @@
+.sky-location{display:grid;grid-template-columns:1fr auto;gap:.7rem;border:1px solid #293451;background:#0b1022;padding:.9rem}
+.sky-location>div:first-child{display:grid;grid-column:1/-1}.sky-location>div span{color:#78aaff;text-transform:uppercase;letter-spacing:.12em;font:700 .58rem "SFMono-Regular",Consolas,monospace}.sky-location small{color:#8996b2}
+.sky-location button,.sky-location select,.sky-location input{border:1px solid #293451;background:#070b19;color:#edf4ff;padding:.55rem;font-size:.72rem}.sky-location label{display:grid;gap:.35rem;color:#8996b2;font-size:.68rem}.sky-location form{grid-column:1/-1}.sky-location form div{display:grid;grid-template-columns:1fr auto;gap:.35rem}.sky-location p{grid-column:1/-1;color:#ffc1b8;margin:0;font-size:.72rem}
+@media(max-width:560px){.sky-location{grid-template-columns:1fr}.sky-location button{width:100%}}

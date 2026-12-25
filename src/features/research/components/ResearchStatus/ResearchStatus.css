@@ -1,0 +1,11 @@
+.research-status { border:1px solid #293451; background:#0a0f21; color:#8996b2; padding:1.25rem; margin-bottom:1.5rem; }
+.research-status strong { color:#dbe4f5; }
+.research-status p { margin:.45rem 0 0; line-height:1.5; font-size:.86rem; }
+.research-status--loading { display:flex; align-items:center; gap:.8rem; }
+.research-status__pulse { width:10px; height:10px; border-radius:50%; background:#78aaff; box-shadow:0 0 0 0 rgba(120,170,255,.6); animation:research-pulse 1.4s ease-out infinite; flex:none; }
+.research-status--error { border-color:#7d4844; color:#e3b8b2; }
+.research-status--error strong { color:#ffd0c8; }
+.research-status__retry { margin-top:.9rem; border:1px solid #ffb4a8; background:transparent; color:#ffd0c8; padding:.5rem .9rem; font-weight:700; cursor:pointer; }
+.research-status__retry:hover { background:#ffb4a8; color:#1a0f1c; }
+@keyframes research-pulse { 0% { box-shadow:0 0 0 0 rgba(120,170,255,.6); } 100% { box-shadow:0 0 0 14px rgba(120,170,255,0); } }
+@media (prefers-reduced-motion:reduce) { .research-status__pulse { animation:none; } }

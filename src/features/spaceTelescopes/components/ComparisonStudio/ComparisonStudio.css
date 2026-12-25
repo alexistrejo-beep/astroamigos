@@ -1,0 +1,26 @@
+/* ============ Estudio de comparación Hubble / Webb / Roman ============ */
+.comparison-studio { display:grid; gap:1.1rem; margin-top:3.5rem; }
+.comparison-studio__head h2 { margin:.2rem 0 .5rem; font-size:2rem; }
+.comparison-studio__intro { margin:0; color:#9baac7; max-width:760px; line-height:1.55; }
+
+.comparison-studio__targets { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; }
+.comparison-studio__targets span { color:#8996b2; font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; margin-right:.2rem; }
+.comparison-studio__targets button { border:1px solid #293451; background:#070a12; color:#aebbd5; padding:.35rem .7rem; font-size:.78rem; cursor:pointer; border-radius:999px; }
+.comparison-studio__targets button:hover { color:#fff; border-color:#405681; }
+.comparison-studio__targets button.is-active { color:#070a12; background:#dbe4f5; border-color:#dbe4f5; font-weight:700; }
+
+.comparison-studio__toolbar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.6rem; }
+.comparison-studio__views { display:inline-flex; }
+.comparison-studio__views button { border:1px solid #405681; background:#0e1424; color:#dbe4f5; padding:.5rem .9rem; font-size:.8rem; font-weight:700; cursor:pointer; }
+.comparison-studio__views button + button { border-left:0; }
+.comparison-studio__views button.is-active { background:#dbe4f5; color:#070a12; border-color:#dbe4f5; }
+.comparison-studio__sync { color:#8996b2; font-size:.74rem; }
+.comparison-studio__error button { margin-left:.5rem; border:1px solid currentColor; background:transparent; color:inherit; padding:.15rem .5rem; cursor:pointer; }
+
+.comparison-studio__slots { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.comparison-studio button:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+
+@media (max-width:760px) {
+  .comparison-studio__slots { grid-template-columns:1fr; }
+  .comparison-studio__head h2 { font-size:1.6rem; }
+}

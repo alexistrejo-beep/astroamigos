@@ -1,0 +1,5 @@
+.suggested-topics { display:flex; gap:.5rem; flex-wrap:wrap; align-items:center; margin:1rem 0 2rem; }
+.suggested-topics button { border:1px solid #293451; background:#0b1022; color:#aebbd5; padding:.55rem .7rem; font-size:.72rem; cursor:pointer; transition:color .15s ease, border-color .15s ease; }
+.suggested-topics button:hover, .suggested-topics button:focus-visible { color:#fff; border-color:#597bb8; }
+.suggested-topics--compact { margin:.9rem 0 0; }
+.suggested-topics__label { color:#8996b2; font-size:.72rem; margin-right:.25rem; }

@@ -1,0 +1,46 @@
+.telescope-modal { --accent:#78aaff; position:fixed; inset:0; z-index:1000; display:grid; place-items:center; padding:1.5rem; }
+.telescope-modal__backdrop { position:absolute; inset:0; border:0; background:rgba(3,5,14,.82); backdrop-filter:blur(6px); cursor:pointer; }
+.telescope-modal__panel { position:relative; display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); width:min(1080px,100%); max-height:calc(100vh - 3rem); overflow:hidden; background:#0b1022; border:1px solid color-mix(in srgb,var(--accent) 40%,#293451); box-shadow:0 30px 80px rgba(0,0,0,.55), 0 0 60px color-mix(in srgb,var(--accent) 12%,transparent); animation:telescope-modal-in .28s ease-out; }
+.telescope-modal__close { position:absolute; top:.6rem; right:.6rem; z-index:3; width:40px; height:40px; border:1px solid #405681; background:#070b19; color:#fff; font-size:1.5rem; line-height:1; cursor:pointer; }
+.telescope-modal__close:hover, .telescope-modal__close:focus-visible { border-color:var(--accent); color:var(--accent); }
+.telescope-modal__media { padding:1.25rem; border-right:1px solid #1d2640; overflow-y:auto; }
+.telescope-modal__badges { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:.9rem; }
+.telescope-modal__badges span { border:1px solid #293451; color:#aebbd5; padding:.3rem .55rem; font-size:.7rem; }
+.telescope-modal__content { padding:1.6rem 1.75rem 1.75rem; overflow-y:auto; }
+.telescope-modal__content h2 { margin:.25rem 2.5rem 1rem 0; font-size:clamp(1.6rem,3vw,2.3rem); letter-spacing:-.02em; line-height:1.05; }
+.telescope-modal__content h3 { margin:1.6rem 0 .6rem; color:var(--accent); font:700 .7rem "SFMono-Regular",Consolas,monospace; text-transform:uppercase; letter-spacing:.14em; }
+.telescope-modal__content p { color:#b8c4dc; line-height:1.65; }
+.telescope-modal__view { margin-top:1.25rem; animation:telescope-fade .25s ease-out; }
+.telescope-modal__lead { color:#e3eaf8 !important; font-size:1.05rem; }
+.telescope-modal__lead--kids { font-size:1.25rem; line-height:1.6; color:#fff3dd !important; }
+.telescope-modal__bubble { display:flex; gap:.6rem; border:1px solid rgba(255,184,107,.4); background:rgba(255,184,107,.07); padding:.85rem 1rem; border-radius:14px; color:#ffe7c2 !important; font-size:1.02rem; }
+.telescope-modal__specs { display:grid; grid-template-columns:1fr 1fr; gap:.5rem; margin:0; }
+.telescope-modal__specs div { border:1px solid #1d2640; background:#080d1d; padding:.65rem .75rem; }
+.telescope-modal__specs dt { color:#65718d; font-size:.66rem; text-transform:uppercase; letter-spacing:.08em; margin-bottom:.25rem; }
+.telescope-modal__specs dd { margin:0; color:#dbe4f5; font-size:.86rem; }
+.telescope-modal__specs small { display:block; margin-top:.25rem; color:#8996b2; font-size:.74rem; line-height:1.45; }
+.telescope-modal__instruments { margin:0; padding:0; list-style:none; display:grid; gap:.45rem; }
+.telescope-modal__instruments li { color:#b8c4dc; font-size:.86rem; line-height:1.5; }
+.telescope-modal__instruments strong { color:var(--accent); margin-right:.35rem; font-family:"SFMono-Regular",Consolas,monospace; }
+.telescope-modal__benefits { margin:0; padding:0; list-style:none; display:grid; gap:.65rem; }
+.telescope-modal__benefits li { display:grid; grid-template-columns:2rem 1fr; gap:.5rem; align-items:start; }
+.telescope-modal__benefits li > span { font-size:1.3rem; }
+.telescope-modal__benefits strong { color:#dbe4f5; }
+.telescope-modal__benefits p { margin:.2rem 0 0; font-size:.88rem; }
+.telescope-modal__benefits--kids p { font-size:1rem; color:#ffe7c2; }
+.telescope-modal__fun { margin:0; padding:0; list-style:none; display:grid; gap:.55rem; }
+.telescope-modal__fun li { color:#fff3dd; font-size:1.02rem; line-height:1.55; }
+.telescope-modal__links { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem .9rem; margin-top:1.75rem; padding-top:1rem; border-top:1px solid #1d2640; font-size:.78rem; color:#8996b2; }
+.telescope-modal__links a { color:var(--accent); font-weight:700; text-decoration:none; }
+.telescope-modal__links a:hover { text-decoration:underline; }
+.telescope-modal__sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+@keyframes telescope-modal-in { from { opacity:0; transform:translateY(14px) scale(.98); } to { opacity:1; transform:none; } }
+@keyframes telescope-fade { from { opacity:0; } to { opacity:1; } }
+@media (max-width:860px) {
+  .telescope-modal { padding:0; place-items:stretch; }
+  .telescope-modal__panel { grid-template-columns:1fr; max-height:100vh; overflow-y:auto; }
+  .telescope-modal__media { border-right:0; border-bottom:1px solid #1d2640; overflow:visible; }
+  .telescope-modal__content { overflow:visible; }
+  .telescope-modal__specs { grid-template-columns:1fr; }
+}
+@media (prefers-reduced-motion:reduce) { .telescope-modal__panel, .telescope-modal__view { animation:none; } }

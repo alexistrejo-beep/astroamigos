@@ -1,0 +1,50 @@
+.moon-dashboard,
+.moon-dashboard * { font-variant-numeric: tabular-nums; }
+.moon-dashboard { display: grid; gap: 1rem; color: #eaf0ff; }
+.moon-dashboard__header {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, 360px); gap: 1rem; align-items: end;
+  border: 1px solid #293451; background: linear-gradient(135deg, #11182d, #090d1b); border-radius: 16px; padding: 1.2rem;
+}
+.moon-dashboard__header h2 { margin: .15rem 0; font-size: clamp(1.45rem, 3vw, 2.35rem); text-transform: capitalize; }
+.moon-dashboard__eyebrow, .moon-dashboard__section-kicker, .moon-dashboard__day-label {
+  color: #91a9da; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+}
+.moon-dashboard__today { display: grid; gap: .2rem; border-left: 3px solid #78aaff; padding-left: .9rem; }
+.moon-dashboard__today span { color: #91a9da; font-size: .72rem; text-transform: uppercase; }
+.moon-dashboard__today strong { text-transform: capitalize; }
+.moon-dashboard__today time { color: #9baac7; font-family: Consolas, monospace; }
+.moon-dashboard__hero { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 1rem; align-items: stretch; }
+.moon-dashboard__observations { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.moon-dashboard__section { border: 1px solid #293451; background: #0d1327; border-radius: 14px; padding: 1rem; }
+.moon-dashboard__section-heading { margin-bottom: .7rem; }
+.moon-dashboard__section-heading p { margin: 0; color: #91a9da; text-transform: uppercase; font-size: .72rem; font-weight: 800; }
+.moon-dashboard__section h3 { margin: .15rem 0 .7rem; font-size: 1.15rem; }
+.moon-dashboard__metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; margin: 0; }
+.moon-dashboard__metrics div, .moon-dashboard__day-card dl div {
+  display: grid; gap: .15rem; border-bottom: 1px solid rgba(158,179,221,.14); padding-bottom: .45rem;
+}
+.moon-dashboard__metrics dt, .moon-dashboard__day-card dt { color: #91a0ba; font-size: .73rem; }
+.moon-dashboard__metrics dd, .moon-dashboard__day-card dd { margin: 0; font-weight: 800; font-family: Consolas, monospace; }
+.moon-dashboard__targets { display: grid; gap: .35rem; padding-left: 1.1rem; }
+.moon-dashboard__hemisphere { color: #b9c4d9; border-left: 3px solid #77d7a8; padding-left: .7rem; }
+.moon-dashboard__comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) 170px; gap: .8rem; }
+.moon-dashboard__day-card { border: 1px solid #293451; background: #0d1327; border-radius: 14px; padding: 1rem; }
+.moon-dashboard__day-card h4 { margin: .25rem 0; text-transform: capitalize; font-size: 1.15rem; }
+.moon-dashboard__day-card dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; margin: .8rem 0 0; }
+.moon-dashboard__variation {
+  display: grid; align-content: center; gap: .5rem; border: 1px solid #4a607e; background: #11182d;
+  border-radius: 14px; padding: 1rem; text-align: center;
+}
+.moon-dashboard__variation strong { color: #77d7a8; font-size: 1.35rem; }
+.moon-dashboard__variation small { color: #91a0ba; line-height: 1.35; }
+.moon-dashboard__state { border: 1px solid #293451; border-radius: 12px; padding: .8rem 1rem; color: #b9c4d9; }
+.moon-dashboard__state--error { border-color: #7e4650; color: #ffd0d0; }
+@media (max-width: 1050px) {
+  .moon-dashboard__hero, .moon-dashboard__comparison { grid-template-columns: 1fr; }
+  .moon-dashboard__hero .animated-moon { justify-self: center; }
+}
+@media (max-width: 760px) {
+  .moon-dashboard__header, .moon-dashboard__observations { grid-template-columns: 1fr; }
+  .moon-dashboard__today { border-left: 0; border-top: 3px solid #78aaff; padding: .7rem 0 0; }
+  .moon-dashboard__day-card dl, .moon-dashboard__metrics { grid-template-columns: 1fr; }
+}

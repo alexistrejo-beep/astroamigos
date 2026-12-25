@@ -1,0 +1,14 @@
+.upload-photo-form__toggle { border:1px solid #597bb8; background:#11182e; color:#dce8ff; padding:.7rem .9rem; }
+.upload-photo-form__form { margin-top:1rem; background:#0b1022; border:1px solid rgba(158,179,221,.17); padding:1.25rem; }
+.upload-photo-form__grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
+.upload-photo-form__form label { display:grid; gap:.45rem; color:#8996b2; font-size:.75rem; margin-top:.5rem; }
+.upload-photo-form__form input,.upload-photo-form__form select,.upload-photo-form__form textarea { width:100%; border:1px solid #293451; background:#070b19; color:#fff; padding:.65rem; outline:none; }
+.upload-photo-form__actions { display:flex; align-items:center; gap:1rem; margin-top:1rem; }
+.upload-photo-form__actions img { height:56px; width:56px; object-fit:cover; }
+.upload-photo-form__actions button { margin-left:auto; border:0; background:#78aaff; color:#061022; padding:.7rem 1.2rem; font-weight:800; }
+.upload-photo-form__actions button:disabled { opacity:.45; }
+.upload-photo-form__error { color:#ff9696; }.upload-photo-form__success { color:#78d7a5; }
+.upload-photo-form__technical { border:1px solid #293451; margin:1rem 0 0; padding:.8rem 1rem; display:grid; grid-template-columns:repeat(2,1fr); gap:.8rem; }
+.upload-photo-form__technical legend { color:#b9c8e6; padding:0 .35rem; }
+.upload-photo-form__technical label { margin-top:0 !important; }
+@media(max-width:760px){.upload-photo-form__grid{grid-template-columns:1fr 1fr}}

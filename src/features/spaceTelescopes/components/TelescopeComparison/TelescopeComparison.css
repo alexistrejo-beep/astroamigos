@@ -1,0 +1,11 @@
+.telescope-comparison { margin-top:3.5rem; }
+.telescope-comparison h2 { margin:.2rem 0 1.1rem; font-size:2rem; }
+.telescope-comparison__scroll { overflow-x:auto; border:1px solid #293451; }
+.telescope-comparison table { width:100%; min-width:560px; border-collapse:collapse; background:#0b1022; }
+.telescope-comparison th, .telescope-comparison td { padding:.85rem 1rem; text-align:left; border-bottom:1px solid #1d2640; font-size:.88rem; }
+.telescope-comparison thead th { --accent:#78aaff; color:var(--accent); font:700 .72rem "SFMono-Regular",Consolas,monospace; text-transform:uppercase; letter-spacing:.1em; border-bottom:2px solid color-mix(in srgb,var(--accent) 45%,#1d2640); }
+.telescope-comparison tbody th { color:#8996b2; font-weight:600; width:22%; }
+.telescope-comparison td { color:#dbe4f5; }
+.telescope-comparison tbody tr:last-child > * { border-bottom:0; }
+.telescope-comparison tbody tr:hover > * { background:#0e1530; }
+.telescope-comparison__sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }

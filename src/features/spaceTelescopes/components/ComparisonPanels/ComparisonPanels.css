@@ -1,0 +1,15 @@
+.comparison-panels { --ratio:1; }
+.comparison-panels figure { margin:0; }
+.comparison-panels__frame { position:relative; width:100%; aspect-ratio:var(--ratio); overflow:hidden; background:#050816; border:1px solid #293451; }
+.comparison-panels figcaption { display:flex; justify-content:space-between; gap:.5rem; flex-wrap:wrap; margin-top:.5rem; font-size:.8rem; }
+.comparison-panels figcaption strong { color:#fff; }
+.comparison-panels figcaption span { color:#8996b2; }
+.comparison-panels--side { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; }
+.comparison-panels--toggle figure { width:min(100%, calc(66vh * var(--ratio))); margin:0 auto; }
+.comparison-panels__layer { position:absolute; inset:0; opacity:0; transition:opacity .45s ease; }
+.comparison-panels__layer.is-visible { opacity:1; }
+.comparison-panels__switch { display:block; margin:.8rem auto 0; border:1px solid var(--accent,#78aaff); background:transparent; color:#dbe4f5; padding:.6rem 1rem; cursor:pointer; font-size:.82rem; }
+.comparison-panels__switch strong { color:var(--accent,#78aaff); }
+.comparison-panels__switch:hover, .comparison-panels__switch:focus-visible { background:color-mix(in srgb,var(--accent,#78aaff) 18%,transparent); }
+@media (max-width:640px) { .comparison-panels--side { grid-template-columns:1fr; } }
+@media (prefers-reduced-motion:reduce) { .comparison-panels__layer { transition:none; } }

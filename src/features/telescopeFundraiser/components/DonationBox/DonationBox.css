@@ -1,0 +1,36 @@
+.donation-box { display:grid; gap:.8rem; border:1px solid #1f2a45; background:#0e1424; padding:1.1rem; border-radius:12px; }
+.donation-box header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.6rem; }
+.donation-box h3 { margin:0; font-size:1.1rem; color:#fff; }
+.donation-box__kind { display:inline-flex; border:1px solid #293451; border-radius:999px; padding:2px; background:#070a12; }
+.donation-box__kind label { position:relative; padding:.3rem .7rem; border-radius:999px; font-size:.72rem; font-weight:700; color:#9baac7; cursor:pointer; }
+.donation-box__kind label.is-active { background:#dbe4f5; color:#070a12; }
+.donation-box__kind input { position:absolute; opacity:0; inset:0; cursor:pointer; }
+.donation-box__kind label:focus-within { outline:2px solid #fff; outline-offset:2px; }
+.donation-box__notice { margin:0; padding:.55rem .7rem; border-left:3px solid #78aaff; background:rgba(120,170,255,.07); color:#aebbd5; font-size:.76rem; line-height:1.5; }
+.donation-box__done { margin:0; padding:.8rem; border:1px dashed rgba(255,216,138,.5); color:#ffd88a; font-size:.86rem; }
+
+.donation-box__amounts { border:0; padding:0; margin:0; display:grid; gap:.45rem; min-width:0; }
+.donation-box__amounts legend { padding:0; margin-bottom:.4rem; color:#8996b2; font-size:.68rem; text-transform:uppercase; letter-spacing:.08em; }
+.donation-box__chips { display:flex; flex-wrap:wrap; gap:.4rem; }
+.donation-box__chips button { border:1px solid #405681; background:#070a12; color:#dbe4f5; padding:.5rem .8rem; border-radius:8px; font-weight:700; font-size:.84rem; font-variant-numeric:tabular-nums; cursor:pointer; transition:border-color .15s ease, background .15s ease; }
+.donation-box__chips button:hover { border-color:#b89cff; }
+.donation-box__chips button.is-active { background:#b89cff; border-color:#b89cff; color:#070a12; }
+.donation-box__chips .is-complete-chip { border-color:rgba(255,216,138,.55); color:#ffd88a; }
+.donation-box__chips .is-complete-chip.is-active { background:#ffd88a; color:#070a12; }
+.donation-box__label, .donation-box__grid label > span { color:#8996b2; font-size:.68rem; text-transform:uppercase; letter-spacing:.08em; }
+.donation-box__label small, .donation-box__grid small { text-transform:none; letter-spacing:0; color:#65718d; }
+.donation-box input:not([type="radio"]) { width:100%; box-sizing:border-box; border:1px solid #293451; background:#070a12; color:#fff; padding:.6rem .7rem; border-radius:8px; font-size:.92rem; }
+.donation-box input[aria-invalid="true"] { border-color:#ffb4a7; }
+.donation-box__grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.6rem; }
+.donation-box__grid label { display:grid; gap:.3rem; min-width:0; }
+.donation-box__error { color:#ffb4a7; font-size:.76rem; }
+
+.donation-box__submit { border:0; border-radius:10px; padding:.8rem 1rem; background:linear-gradient(90deg,#78aaff,#b89cff); color:#070a12; font-weight:800; font-size:.95rem; cursor:pointer; transition:filter .15s ease, transform .15s ease; }
+.donation-box__submit:hover:not(:disabled) { filter:brightness(1.08); transform:translateY(-1px); }
+.donation-box__submit:disabled { opacity:.65; cursor:wait; }
+.donation-box__status { margin:0; min-height:1.1rem; font-size:.84rem; }
+.donation-box__status.is-success { color:#8fe3b4; font-weight:700; }
+.donation-box__status.is-error { color:#ffb4a7; }
+.donation-box button:focus-visible, .donation-box input:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+@media (max-width:560px) { .donation-box__grid { grid-template-columns:1fr; } }
+@media (prefers-reduced-motion:reduce) { .donation-box__submit { transition:none; } }

@@ -1,0 +1,57 @@
+.ccm { position:fixed; inset:0; z-index:1000; display:grid; place-items:center; padding:1rem; background:rgba(3,5,10,.78); backdrop-filter:blur(6px); animation:ccm-fade .18s ease; }
+.ccm__dialog { width:min(680px,100%); max-height:calc(100dvh - 2rem); overflow:auto; border:1px solid #293451; border-radius:16px; background:linear-gradient(170deg,#0e1424,#070a12 80%); box-shadow:0 30px 80px rgba(0,0,0,.6); color:#dbe4f5; scrollbar-width:thin; }
+.ccm__head { position:sticky; top:0; z-index:1; display:flex; justify-content:space-between; gap:1rem; align-items:flex-start; padding:1rem 1.2rem .8rem; background:rgba(14,20,36,.96); border-bottom:1px solid #1f2a45; }
+.ccm__eyebrow { margin:0; font:700 .62rem "SFMono-Regular",Consolas,monospace; text-transform:uppercase; letter-spacing:.14em; color:#b89cff; }
+.ccm__head h2 { margin:.2rem 0 0; font-size:1.2rem; color:#fff; }
+.ccm__close { flex:none; width:2.2rem; height:2.2rem; border:1px solid #293451; border-radius:50%; background:transparent; color:#dbe4f5; font-size:1.3rem; cursor:pointer; }
+.ccm__close:hover { border-color:#78aaff; }
+.ccm__form { display:grid; gap:.85rem; padding:1rem 1.2rem 1.2rem; }
+.ccm__types { display:flex; flex-wrap:wrap; gap:.5rem; border:0; margin:0; padding:0; }
+.ccm__types legend { width:100%; margin-bottom:.4rem; font-size:.72rem; text-transform:uppercase; letter-spacing:.1em; color:#9eb8df; }
+.ccm__types label { flex:1 1 180px; display:flex; align-items:center; gap:.45rem; padding:.65rem .8rem; border:1px solid #293451; border-radius:10px; background:#0b1020; cursor:pointer; font-weight:700; }
+.ccm__types label.is-active { border-color:#b89cff; background:rgba(184,156,255,.1); color:#fff; }
+.ccm__types input { accent-color:#b89cff; }
+.ccm__types label:focus-within { outline:2px solid #fff; outline-offset:2px; }
+.ccm__privacy { margin:0; padding:.65rem .8rem; border:1px solid rgba(143,227,180,.35); border-radius:10px; background:rgba(143,227,180,.07); color:#c9f0da; font-size:.82rem; line-height:1.5; }
+.ccm__grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:.75rem; }
+.ccm__grid--money { grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); }
+.ccm__field { display:grid; gap:.3rem; min-width:0; }
+.ccm__field > span { font-size:.74rem; font-weight:700; color:#aebbd5; }
+.ccm__field input, .ccm__field select, .ccm__field textarea { width:100%; box-sizing:border-box; border:1px solid #293451; border-radius:9px; background:#070a12; color:#fff; padding:.6rem .7rem; font:inherit; font-size:.9rem; }
+.ccm__field textarea { resize:vertical; min-height:4.5rem; }
+.ccm__field input:focus, .ccm__field select:focus, .ccm__field textarea:focus { outline:none; border-color:#78aaff; box-shadow:0 0 0 3px rgba(120,170,255,.18); }
+.ccm__field small { color:#65718d; font-size:.72rem; line-height:1.4; }
+.ccm__field.has-error input, .ccm__field.has-error select, .ccm__field.has-error textarea { border-color:#ff8f7d; }
+.ccm__error { color:#ffb4a7 !important; }
+.ccm__model { display:grid; grid-template-columns:minmax(0,1fr) 92px; gap:.75rem; align-items:center; }
+.ccm__preview { width:92px; aspect-ratio:1; border:1px dashed #293451; border-radius:10px; background:#070a12; }
+.ccm__more { border:1px solid #1f2a45; border-radius:10px; padding:.5rem .8rem; }
+.ccm__more summary { cursor:pointer; color:#9eb8df; font-size:.82rem; font-weight:700; }
+.ccm__more[open] summary { margin-bottom:.7rem; }
+.ccm__consent { display:grid; grid-template-columns:auto 1fr; gap:.3rem .6rem; align-items:start; padding:.7rem .8rem; border:1px solid #293451; border-radius:10px; background:#0b1020; font-size:.84rem; line-height:1.45; cursor:pointer; }
+.ccm__consent input { margin-top:.2rem; width:1.05rem; height:1.05rem; accent-color:#8fe3b4; }
+.ccm__consent.has-error { border-color:#ff8f7d; }
+.ccm__consent small { grid-column:2; font-size:.74rem; }
+.ccm__notice { margin:0; color:#8996b2; font-size:.76rem; line-height:1.5; }
+.ccm__form-error { margin:0; }
+.ccm__form-error-inline { margin:0; color:#ffb4a7; font-size:.82rem; }
+.ccm__actions { display:flex; justify-content:flex-end; gap:.5rem; flex-wrap:wrap; }
+.ccm__actions button { display:inline-flex; align-items:center; gap:.45rem; border:1px solid #405681; border-radius:999px; background:transparent; color:#dbe4f5; padding:.6rem 1.1rem; font-weight:700; cursor:pointer; }
+.ccm__actions .is-primary { border-color:transparent; background:linear-gradient(135deg,#ffd88a,#ffb36b); color:#1a1205; }
+.ccm__actions button:disabled { opacity:.6; cursor:progress; }
+.ccm button:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+.ccm__spinner { width:.9rem; height:.9rem; border:2px solid rgba(26,18,5,.3); border-top-color:#1a1205; border-radius:50%; animation:ccm-spin .8s linear infinite; }
+.ccm__done { display:grid; justify-items:center; gap:.6rem; margin:1.2rem; text-align:center; }
+.ccm__done svg { width:140px; height:140px; }
+@keyframes ccm-fade { from { opacity:0; } }
+@keyframes ccm-spin { to { transform:rotate(360deg); } }
+@media (max-width:520px) { .ccm { padding:0; align-items:end; } .ccm__dialog { max-height:94dvh; border-radius:16px 16px 0 0; } .ccm__grid--money { grid-template-columns:1fr; } .ccm__model { grid-template-columns:1fr; } .ccm__preview { display:none; } }
+@media (prefers-reduced-motion:reduce) { .ccm { animation:none; } .ccm__spinner { animation-duration:2s; } }
+
+/* Selector de telescopio: modelo real con precio de tienda u orientativo */
+.ccm__telescope { display:grid; gap:.6rem; border:0; margin:0; padding:0; min-width:0; }
+.ccm__telescope legend { margin-bottom:.4rem; font-size:.72rem; text-transform:uppercase; letter-spacing:.1em; color:#9eb8df; }
+.ccm__source { display:flex; flex-wrap:wrap; border:1px solid #293451; border-radius:10px; overflow:hidden; }
+.ccm__source button { flex:1 1 180px; border:0; background:#0b1020; color:#aebbd5; padding:.55rem .7rem; font-size:.78rem; font-weight:700; cursor:pointer; }
+.ccm__source button.is-active { background:rgba(255,216,138,.14); color:#ffd88a; box-shadow:inset 0 -2px 0 #ffd88a; }
+.ccm__head { background:#0e1424; z-index:5; }

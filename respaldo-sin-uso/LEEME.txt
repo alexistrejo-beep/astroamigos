@@ -1,0 +1,7 @@
+Archivos de AstroAmigos que ningún módulo usaba (revisión del 25/12/2026).
+Se movieron acá —con la misma estructura de carpetas— en lugar de borrarlos, porque el
+proyecto no tiene control de versiones. No forman parte de la página ni de la compilación.
+Para recuperar uno, copialo de nuevo a la misma ruta dentro de src/.
+Incluye: paneles lunares reemplazados (MoonTodayPanel, MoonDayCalendar, MoonWindowSummary,
+moonLook, useMoonSummary), versiones anteriores de componentes del Inicio, la galería y un
+selector de ubicación compartido que no se llegó a usar.

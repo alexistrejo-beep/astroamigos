@@ -1,0 +1,7 @@
+.sky-dome { position:relative; width:100%; height:min(68vh, 620px); min-height:360px; overflow:hidden; border:1px solid rgba(130,178,255,.24); background:#03060f; border-radius:10px; }
+.sky-dome__canvas { display:block; touch-action:none; cursor:grab; outline:none; }
+.sky-dome__canvas:active { cursor:grabbing; }
+.sky-dome__canvas:focus-visible { box-shadow:inset 0 0 0 2px #d5a84b; }
+.sky-dome__overlay { position:absolute; inset:auto 1rem 1rem 1rem; padding:.7rem .9rem; border:1px solid rgba(130,178,255,.24); background:rgba(8,18,38,.88); color:#9eb8df; font-size:.9rem; border-radius:8px; }
+.sky-dome__overlay--error { color:#ffb4a7; border-color:rgba(255,180,167,.35); }
+@media (max-width:700px){ .sky-dome { height:62vh; min-height:320px; } }

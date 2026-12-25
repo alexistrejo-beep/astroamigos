@@ -1,0 +1,44 @@
+.current-moon {
+  display: grid; grid-template-columns: auto 1fr; gap: 2.5rem; align-items: center;
+  border: 1px solid rgba(160, 181, 224, 0.15); border-radius: 22px; padding: 2rem;
+  background: radial-gradient(circle at 15% 50%, rgba(255, 245, 210, 0.07), transparent 40%), rgba(8, 12, 30, 0.85);
+}
+.current-moon__visual { padding: 0.5rem; }
+.current-moon h2 { margin: 0.2rem 0; font-size: clamp(2rem, 4vw, 3rem); }
+.current-moon__trend { margin: 0; color: #9baac7; }
+.current-moon__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin: 1.2rem 0; background: rgba(160, 181, 224, 0.12); border-radius: 12px; overflow: hidden; }
+.current-moon__stats div { background: #0a0f24; padding: 0.7rem 0.8rem; }
+.current-moon__stats dt { font-size: 0.6rem; color: #65718d; letter-spacing: 0.14em; }
+.current-moon__stats dd { margin: 0.2rem 0 0; font-size: 1.05rem; color: #fff; }
+.current-moon h3 { margin: 0 0 0.5rem; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: #78aaff; }
+.current-moon__next { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.4rem 1rem; }
+.current-moon__next li { display: flex; align-items: center; gap: 0.55rem; font-size: 0.88rem; }
+.current-moon__next li .mono { margin-left: auto; font-size: 0.72rem; color: #9baac7; }
+.current-moon__note { margin: 0.9rem 0 0; font-size: 0.74rem; color: #56617c; }
+@media (max-width: 900px) {
+  .current-moon { grid-template-columns: 1fr; justify-items: center; text-align: center; padding: 1.4rem; }
+  .current-moon__info { width: 100%; text-align: left; }
+  .current-moon__stats { grid-template-columns: repeat(2, 1fr); }
+  .current-moon__next { grid-template-columns: 1fr; }
+}
+
+/* Fecha seleccionada, navegación por días y selector de hemisferio */
+.current-moon--error, .current-moon--empty { display: block; color: #9baac7; }
+.current-moon--error { color: #ffd0d0; border-color: rgba(255, 123, 123, 0.4); }
+.current-moon__visual { display: grid; justify-items: center; gap: 0.9rem; }
+.current-moon__hemi { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px; }
+.current-moon__hemi button {
+  border: 1px solid rgba(160, 181, 224, 0.2); background: transparent; color: #8793af;
+  border-radius: 8px; padding: 0.35rem 0.6rem; font-size: 0.74rem;
+}
+.current-moon__hemi button.active { background: #1a2a57; color: #fff; border-color: #78aaff; }
+.current-moon__hemi small { width: 100%; text-align: center; font-size: 0.66rem; color: #56617c; }
+.current-moon__nav { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.current-moon__nav .eyebrow { margin: 0; }
+.current-moon__nav button {
+  border: 1px solid rgba(160, 181, 224, 0.25); background: transparent; color: #dbe6ff;
+  border-radius: 999px; padding: 0.3rem 0.75rem; font-size: 0.78rem;
+}
+.current-moon__nav button:hover { border-color: #78aaff; }
+.current-moon__nav .current-moon__now { border-color: rgba(255, 207, 90, 0.45); color: #ffe3a1; }
+.current-moon__trend b { color: #ffe3a1; font-weight: 600; }

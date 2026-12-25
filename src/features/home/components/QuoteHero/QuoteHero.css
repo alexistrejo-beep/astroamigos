@@ -1,0 +1,48 @@
+.quote-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(240px, 1fr);
+  align-items: center;
+  gap: 2rem;
+  min-height: 62vh;
+  padding: 2rem 0;
+}
+.quote-hero__sky { position: absolute; inset: -2rem 0; pointer-events: none; }
+.quote-hero__sky span { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #fff; animation: hero-twinkle 3.5s ease-in-out infinite; }
+.quote-hero__text { position: relative; }
+.quote-hero blockquote { margin: 0.8rem 0 0; }
+.quote-hero blockquote p {
+  margin: 0;
+  font-size: clamp(1.9rem, 4.4vw, 3.5rem);
+  line-height: 1.12;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  background: linear-gradient(100deg, #ffffff 30%, #9fc2ff 70%, #d8d2ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.quote-hero blockquote footer { margin-top: 1rem; color: #ffcf5a; font-weight: 600; }
+.quote-hero blockquote cite { color: #8793af; font-weight: 400; }
+.quote-hero__invite { max-width: 620px; margin: 1.4rem 0 0; color: #b4c0da; font-size: 1.08rem; line-height: 1.6; }
+.quote-hero__cta { display: flex; gap: 0.7rem; flex-wrap: wrap; margin-top: 1.6rem; }
+.quote-hero__cta button { border: 1px solid rgba(160, 181, 224, 0.3); background: transparent; color: #edf4ff; border-radius: 999px; padding: 0.75rem 1.3rem; font-weight: 600; }
+.quote-hero__cta button:hover { border-color: #78aaff; }
+.quote-hero__cta .primary { background: #78aaff; border-color: #78aaff; color: #050816; }
+.quote-hero__cta .primary:hover { background: #9fc2ff; }
+
+.quote-hero__orbits { width: 100%; max-width: 380px; justify-self: center; overflow: visible; }
+.quote-hero__orbits .orbit { fill: none; stroke: rgba(160, 181, 224, 0.18); }
+.quote-hero__orbits .orbit--dashed { stroke-dasharray: 3 6; }
+.quote-hero__orbits .spin { transform-origin: 160px 160px; animation: hero-spin linear infinite; }
+.spin--fast { animation-duration: 9s !important; }
+.spin--slow { animation-duration: 22s !important; }
+.spin--slowest { animation-duration: 48s !important; }
+.spin-local { transform-origin: 288px 160px; animation: hero-spin 4s linear infinite; }
+@keyframes hero-spin { to { transform: rotate(360deg); } }
+@keyframes hero-twinkle { 50% { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) { .quote-hero * { animation: none !important; } }
+@media (max-width: 860px) {
+  .quote-hero { grid-template-columns: 1fr; min-height: auto; }
+  .quote-hero__orbits { max-width: 240px; order: -1; }
+}

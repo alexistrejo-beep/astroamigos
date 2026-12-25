@@ -1,0 +1,13 @@
+.coming-soon {
+  min-height: 60vh;
+  display: grid;
+  align-content: center;
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.coming-soon h1 { margin: .25rem 0 .75rem; font-size: clamp(2.5rem, 7vw, 5rem); }
+.coming-soon p:last-child { color: #9baac7; font-size: 1.1rem; }
+.eyebrow { color: #77a7ff; letter-spacing: .18em; text-transform: uppercase; font: 700 .75rem "SFMono-Regular", Consolas, monospace; }
+.section-loading { margin: 4rem auto; text-align: center; color: #9baac7; font-variant-numeric: tabular-nums; }

@@ -1,0 +1,16 @@
+.mini-stellarium { margin:1.25rem 0; padding:1.25rem; border:1px solid rgba(130,178,255,.24); background:linear-gradient(160deg,rgba(10,22,48,.96),rgba(4,9,22,.97)); scroll-margin-top:1rem; }
+.mini-stellarium__header h2 { margin:.15rem 0 .35rem; }
+.mini-stellarium__header p:last-child { margin:0; color:#9eb8df; max-width:70ch; }
+.mini-stellarium__stage { display:grid; grid-template-columns:minmax(0,1fr) 320px; gap:.9rem; align-items:start; }
+.mini-stellarium__panels { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:.9rem; margin-top:.9rem; align-items:start; }
+.mini-stellarium__legend { display:flex; flex-wrap:wrap; gap:.4rem 1rem; margin:.5rem 0 0; font-size:.76rem; color:#9eb8df; }
+.mini-stellarium__legend span { display:inline-flex; align-items:center; gap:.35rem; }
+.mini-stellarium__keys { margin-left:auto; color:#7f8bab; }
+.mini-stellarium__legend .dot { width:9px; height:9px; border-radius:50%; display:inline-block; }
+.dot.star { background:#f4f7ff; box-shadow:0 0 6px #cfe0ff; }
+.dot.planet { background:#f3d6a6; outline:1px solid rgba(255,255,255,.4); outline-offset:2px; }
+.dot.dso { border:1.5px solid #9fc3ff; }
+.dot.custom { border:1.5px solid #7ff0d0; border-radius:2px !important; transform:rotate(45deg); }
+.dot.mark { border:1.5px solid #e9bb5a; }
+@media (max-width:1000px){ .mini-stellarium__stage,.mini-stellarium__panels { grid-template-columns:1fr; } .mini-stellarium__keys { margin-left:0; } }
+@media (max-width:600px){ .mini-stellarium { padding:.85rem; } }

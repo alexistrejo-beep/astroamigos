@@ -1,0 +1,8 @@
+.research-boundary { display:grid; grid-template-columns:auto 1fr auto; gap:1rem; align-items:center; border:1px solid #7d4844; background:linear-gradient(135deg,#1a0f1c,#0b1022 60%); padding:1.4rem 1.5rem; margin:1rem 0; }
+.research-boundary__glyph { color:#ffb4a8; font-size:1.6rem; }
+.research-boundary strong { display:block; color:#ffd9d2; font-size:1.05rem; }
+.research-boundary p { margin:.35rem 0 0; color:#c9a9b0; font-size:.82rem; line-height:1.5; }
+.research-boundary button { border:1px solid #ffb4a8; background:transparent; color:#ffd9d2; padding:.6rem 1rem; font-weight:700; cursor:pointer; }
+.research-boundary button:hover { background:#ffb4a8; color:#1a0f1c; }
+.research-boundary--compact { padding:1rem; }
+@media (max-width:640px) { .research-boundary { grid-template-columns:1fr; } }

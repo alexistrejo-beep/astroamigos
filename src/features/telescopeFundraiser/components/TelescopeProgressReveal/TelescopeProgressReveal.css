@@ -1,0 +1,70 @@
+/* ============ Telescopio que se revela con la colecta ============ */
+.tpr { --p:0; --reveal:100%; --blur:5px; --sat:.35; --sketch:.95; margin:0; display:grid; gap:.8rem; }
+.tpr__stage {
+  position:relative; aspect-ratio:1; overflow:hidden; border-radius:14px;
+  border:1px solid #1f2a45; background:#070a12;
+  box-shadow:inset 0 0 60px rgba(0,0,0,.6);
+}
+.tpr--sm .tpr__stage { border-radius:10px; }
+
+/* Cielo: degradado + estrellas que se encienden con el avance */
+.tpr__sky { position:absolute; inset:0; background:
+    radial-gradient(1.2px 1.2px at 12% 18%, #fff 60%, transparent 61%),
+    radial-gradient(1px 1px at 27% 8%, #dfe8ff 60%, transparent 61%),
+    radial-gradient(1.4px 1.4px at 44% 22%, #fff 60%, transparent 61%),
+    radial-gradient(1px 1px at 63% 12%, #cfe0ff 60%, transparent 61%),
+    radial-gradient(1.6px 1.6px at 82% 20%, #fff 60%, transparent 61%),
+    radial-gradient(1px 1px at 90% 42%, #dfe8ff 60%, transparent 61%),
+    radial-gradient(1.2px 1.2px at 8% 46%, #fff 60%, transparent 61%),
+    radial-gradient(1px 1px at 72% 34%, #fff 60%, transparent 61%),
+    radial-gradient(1px 1px at 36% 40%, #cfe0ff 60%, transparent 61%),
+    radial-gradient(1.3px 1.3px at 54% 5%, #fff 60%, transparent 61%),
+    radial-gradient(circle at 50% 115%, rgba(120,170,255,.22), transparent 60%),
+    linear-gradient(180deg, #070a12 0%, #0e1424 70%, #141c31 100%);
+  opacity:calc(.35 + .65 * var(--p)); }
+/* Cuadrícula de plano detrás del boceto, que se desvanece al completarse */
+.tpr__stage::before { content:""; position:absolute; inset:0; background-image:linear-gradient(rgba(143,180,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(143,180,255,.07) 1px,transparent 1px); background-size:20px 20px; opacity:calc(1 - var(--p)); pointer-events:none; }
+
+.tpr__layer { position:absolute; inset:6% 6% 3%; display:grid; place-items:center; }
+.tpr__layer--sketch { opacity:var(--sketch); }
+.tpr__layer--color {
+  clip-path:inset(var(--reveal) 0 0 0);
+  filter:blur(var(--blur)) saturate(var(--sat));
+  will-change:clip-path, filter;
+}
+.tpr.is-complete .tpr__layer--color { filter:none; }
+.tpr.is-complete .telescope-art__glint { opacity:1; animation:tpr-glint 2.6s ease-in-out infinite; }
+@keyframes tpr-glint { 50% { opacity:.45; } }
+
+/* Fotos del modelo (si la campaña tiene imagen) */
+.tpr__photo { width:100%; height:100%; object-fit:contain; }
+.tpr__photo--silhouette { filter:grayscale(1) brightness(.35) contrast(1.6) drop-shadow(0 0 2px rgba(143,180,255,.6)); }
+
+/* Línea de escaneo en el borde de lo revelado */
+.tpr__scan { position:absolute; left:4%; right:4%; top:calc(6% + 91% * (1 - var(--p))); height:2px; background:linear-gradient(90deg,transparent,#ffd88a 20%,#fff 50%,#ffd88a 80%,transparent); box-shadow:0 0 14px 3px rgba(255,216,138,.5); pointer-events:none; }
+
+/* Porcentaje grande */
+.tpr__percent { position:absolute; left:.8rem; bottom:.6rem; font:800 clamp(1.4rem,4vw,2.2rem) "SFMono-Regular",Consolas,monospace; color:rgba(255,255,255,.92); text-shadow:0 2px 14px rgba(0,0,0,.8); }
+.tpr--sm .tpr__percent { font-size:1rem; left:.5rem; bottom:.35rem; }
+
+/* Celebración al 100 % */
+.tpr.is-complete .tpr__stage { border-color:rgba(255,216,138,.6); box-shadow:inset 0 0 60px rgba(0,0,0,.4), 0 0 40px rgba(255,216,138,.18); }
+.tpr__sparkles { position:absolute; inset:0; pointer-events:none; }
+.tpr__sparkles i { position:absolute; width:8px; height:8px; background:#ffd88a; clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%); animation:tpr-sparkle 2.2s ease-in-out infinite; opacity:0; }
+@keyframes tpr-sparkle { 0%,100% { opacity:0; transform:scale(.4) rotate(0); } 45% { opacity:1; transform:scale(1.2) rotate(45deg); } }
+
+/* Etapas */
+.tpr__caption { display:grid; gap:.2rem; }
+.tpr__caption strong { color:#fff; font-size:1rem; }
+.tpr__caption > span { color:#9baac7; font-size:.84rem; }
+.tpr__caption em { color:#ffcf7a; font-size:.74rem; }
+.tpr__stages { display:grid; grid-template-columns:repeat(5,1fr); gap:.3rem; list-style:none; margin:0 0 .35rem; padding:0; }
+.tpr__stages li { position:relative; height:6px; border-radius:3px; background:#1f2a45; }
+.tpr__stages li.is-on { background:linear-gradient(90deg,#f2c14e,#ffd88a); }
+.tpr__stages li span { position:absolute; top:.55rem; left:0; color:#65718d; font:700 .58rem "SFMono-Regular",Consolas,monospace; }
+.tpr__stages li.is-on span { color:#ffd88a; }
+.tpr__stages + strong { margin-top:.9rem; }
+
+@media (prefers-reduced-motion:reduce) {
+  .tpr__sparkles i, .tpr.is-complete .telescope-art__glint { animation:none; opacity:1; }
+}

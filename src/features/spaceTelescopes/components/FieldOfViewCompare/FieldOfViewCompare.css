@@ -1,0 +1,14 @@
+.fov-compare__layers { display:flex; flex-wrap:wrap; gap:.4rem; margin-bottom:.7rem; }
+.fov-compare__layers button { display:inline-flex; align-items:center; gap:.45rem; border:1px solid #293451; background:#070b19; color:#8996b2; padding:.4rem .7rem; font-size:.74rem; font-weight:700; cursor:pointer; }
+.fov-compare__layers button span { width:10px; height:10px; border:1.5px solid var(--layer); }
+.fov-compare__layers button.is-on { color:#fff; border-color:color-mix(in srgb,var(--layer) 60%,#293451); }
+.fov-compare__layers button.is-on span { background:var(--layer); }
+.fov-compare__svg { display:block; width:100%; height:auto; border:1px solid #293451; }
+.fov-compare__svg text { font-family:"SFMono-Regular",Consolas,monospace; }
+.fov-compare__roman rect { transition:fill-opacity .2s ease; }
+.fov-compare__roman:hover rect { fill-opacity:.24; }
+.fov-compare__stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:.5rem; list-style:none; margin:.75rem 0 0; padding:0; }
+.fov-compare__stats li { border:1px solid #1d2640; border-left:3px solid var(--layer); background:#080d1d; padding:.55rem .7rem; display:grid; gap:.15rem; }
+.fov-compare__stats strong { color:#fff; font-size:1.15rem; }
+.fov-compare__stats span { color:#8996b2; font-size:.74rem; }
+.fov-compare__note { margin:.55rem 0 0; color:#65718d; font-size:.7rem; }

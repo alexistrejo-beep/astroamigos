@@ -1,0 +1,28 @@
+.telescope-card { --accent:#78aaff; position:relative; display:flex; flex-direction:column; background:#0b1022; border:1px solid rgba(158,179,221,.16); transition:border-color .25s ease, transform .25s ease, box-shadow .25s ease; }
+.telescope-card::before { content:""; position:absolute; z-index:2; top:-1px; left:-1px; right:-1px; height:3px; background:linear-gradient(90deg,var(--accent),transparent); }
+.telescope-card:hover { border-color:color-mix(in srgb,var(--accent) 50%,#293451); transform:translateY(-3px); box-shadow:0 18px 40px rgba(0,0,0,.35), 0 0 40px color-mix(in srgb,var(--accent) 12%,transparent); }
+.telescope-card:hover .telescope-image__frame img { transform:scale(1.04); }
+.telescope-card__body { display:flex; flex-direction:column; flex:1; padding:1.25rem 1.35rem 1.4rem; }
+.telescope-card__meta { display:flex; justify-content:space-between; align-items:center; gap:.75rem; font:700 .64rem "SFMono-Regular",Consolas,monospace; text-transform:uppercase; letter-spacing:.08em; }
+.telescope-card__status { display:inline-flex; align-items:center; gap:.45rem; color:#7fd4a8; }
+.telescope-card__status > span { width:7px; height:7px; border-radius:50%; background:currentColor; box-shadow:0 0 10px currentColor; }
+.telescope-card__status--new { color:#c4a2ff; }
+.telescope-card__nickname { color:var(--accent); text-align:right; }
+.telescope-card h2 { margin:.65rem 0 .9rem; font-size:1.75rem; letter-spacing:-.02em; }
+.telescope-card__facts { display:grid; gap:.55rem; margin:0 0 1rem; }
+.telescope-card__facts div { display:grid; gap:.15rem; }
+.telescope-card__facts dt { color:#65718d; font-size:.68rem; text-transform:uppercase; letter-spacing:.08em; }
+.telescope-card__facts dd { margin:0; color:#dbe4f5; font-size:.88rem; }
+.telescope-card__facts small { color:#8996b2; }
+.telescope-card__explanation { color:#c6d1e6; line-height:1.6; margin:0 0 1.1rem; }
+.telescope-card.is-kids .telescope-card__explanation { font-size:1.08rem; line-height:1.7; color:#fff3dd; }
+.telescope-card__benefits { border-top:1px solid #1d2640; padding-top:.9rem; margin-bottom:1.2rem; flex:1; }
+.telescope-card__benefits h3 { margin:0 0 .6rem; color:var(--accent); font:700 .68rem "SFMono-Regular",Consolas,monospace; text-transform:uppercase; letter-spacing:.12em; }
+.telescope-card__benefits ul { list-style:none; margin:0; padding:0; display:grid; gap:.5rem; }
+.telescope-card__benefits li { display:grid; grid-template-columns:1.5rem 1fr; gap:.4rem; color:#b8c4dc; font-size:.86rem; line-height:1.45; }
+.telescope-card__more { align-self:flex-start; border:1px solid var(--accent); background:transparent; color:var(--accent); padding:.65rem 1rem; font-weight:700; cursor:pointer; transition:background .2s ease, color .2s ease; }
+.telescope-card__more:hover, .telescope-card__more:focus-visible { background:var(--accent); color:#061022; }
+@media (prefers-reduced-motion:reduce) { .telescope-card, .telescope-card:hover { transition:none; transform:none; } }
+.telescope-card__photos { position:absolute; z-index:2; left:.6rem; bottom:.6rem; display:inline-flex; align-items:center; gap:.4rem; border:1px solid rgba(255,255,255,.25); background:rgba(5,8,22,.78); color:#fff; padding:.35rem .6rem; font-size:.7rem; font-weight:700; cursor:pointer; backdrop-filter:blur(4px); }
+.telescope-card__photos:hover, .telescope-card__photos:focus-visible { background:var(--accent); color:#061022; border-color:var(--accent); }
+.telescope-card__photos-new { background:#7fd4a8; color:#062014; padding:0 .3rem; border-radius:999px; font-size:.62rem; }

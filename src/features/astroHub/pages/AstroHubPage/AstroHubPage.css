@@ -1,0 +1,12 @@
+.astro-hub { display:grid; gap:1.2rem; color:#eaf0ff; background:#070a12; }
+.astro-hub-feature { border:1px solid #293451; background:#090d1b; border-radius:14px; overflow:hidden; }
+.astro-hub-feature>header { display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1rem; border-bottom:1px solid #293451; }
+.astro-hub-feature>header button { border:1px solid #78aaff; background:transparent; color:#78aaff; border-radius:8px; padding:.45rem .65rem; cursor:pointer; }
+.astro-hub-feature>.astro-hub-error,.astro-hub-feature>section { margin:1rem; }
+.astro-hub-feature { border-radius:20px; }
+.astro-hub-feature>section.my-sky-page { margin:1.1rem; }
+.astro-hub-links { display:flex; flex-wrap:wrap; gap:.6rem; }
+.astro-hub-links button { border:1px solid rgba(120,170,255,.48); background:linear-gradient(180deg,#182544,#11182d); color:#dbe8ff; border-radius:11px; padding:.72rem .95rem; cursor:pointer; box-shadow:0 7px 18px rgba(0,0,0,.18); transition:border-color .18s ease,background .18s ease,transform .18s ease; }
+.astro-hub-links button:hover { border-color:#78aaff; background:#1b2a50; transform:translateY(-1px); }
+.astro-hub-links button:focus-visible { outline:2px solid #78aaff; outline-offset:2px; }
+@media (prefers-reduced-motion: reduce) { .astro-hub-links button { transition:none; } .astro-hub-links button:hover { transform:none; } }

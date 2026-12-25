@@ -1,0 +1,65 @@
+.home-hero {
+  min-height: 68vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 5rem 0 4rem;
+}
+
+.home-hero__orb {
+  position: absolute;
+  width: 28rem;
+  height: 28rem;
+  right: -8rem;
+  top: 8%;
+  z-index: -1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 35% 30%, rgba(216, 229, 255, .22), transparent 4%),
+    radial-gradient(circle at 58% 52%, rgba(105, 137, 214, .18), transparent 26%),
+    radial-gradient(circle, rgba(30, 49, 98, .28), rgba(5, 8, 22, 0) 68%);
+  filter: blur(.2px);
+}
+
+.home-hero h1 {
+  max-width: 1040px;
+  margin: .7rem 0 .4rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.6rem, 6.2vw, 6.3rem);
+  line-height: .98;
+  letter-spacing: -.045em;
+  font-weight: 500;
+  text-wrap: balance;
+}
+
+.home-hero__attribution {
+  margin: 1.2rem 0 0;
+  color: #86abed;
+  font: 700 .78rem "SFMono-Regular", Consolas, monospace;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.home-hero__invitation {
+  max-width: 660px;
+  margin: 2.2rem 0 1.5rem;
+  color: #abb8d3;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.home-hero__cta {
+  align-self: flex-start;
+  border: 1px solid #526da1;
+  background: rgba(12, 18, 39, .72);
+  color: #edf4ff;
+  padding: .78rem 1rem;
+  text-transform: uppercase;
+  letter-spacing: .11em;
+  font: 700 .68rem "SFMono-Regular", Consolas, monospace;
+}
+
+.home-hero__cta span { color: #78aaff; margin-left: .7rem; }

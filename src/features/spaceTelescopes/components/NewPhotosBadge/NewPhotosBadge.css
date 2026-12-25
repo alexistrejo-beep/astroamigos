@@ -1,0 +1,7 @@
+.new-photos-badge__live { display:inline-flex; }
+.new-photos-badge { display:inline-flex; align-items:center; gap:.45rem; border:1px solid #7fd4a8; background:rgba(127,212,168,.1); color:#bff0d6; padding:.35rem .7rem; border-radius:999px; font-size:.72rem; font-weight:700; cursor:pointer; animation:new-photos-in .35s ease-out; }
+.new-photos-badge:hover { background:rgba(127,212,168,.2); }
+.new-photos-badge__dot { width:8px; height:8px; border-radius:50%; background:#7fd4a8; box-shadow:0 0 0 0 rgba(127,212,168,.7); animation:new-photos-pulse 1.6s ease-out infinite; }
+@keyframes new-photos-in { from { opacity:0; transform:translateY(-4px); } to { opacity:1; transform:none; } }
+@keyframes new-photos-pulse { 0% { box-shadow:0 0 0 0 rgba(127,212,168,.7); } 100% { box-shadow:0 0 0 10px rgba(127,212,168,0); } }
+@media (prefers-reduced-motion:reduce) { .new-photos-badge, .new-photos-badge__dot { animation:none; } }

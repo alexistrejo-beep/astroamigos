@@ -1,0 +1,5 @@
+.astro-hub-navigation { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.6rem; }
+.astro-hub-navigation button { display:grid; gap:.15rem; border:1px solid #293451; background:#0e1424; color:#b9c4d9; border-radius:12px; padding:.75rem; text-align:left; cursor:pointer; }
+.astro-hub-navigation button.active { border-color:#78aaff; color:#fff; background:#151e36; }
+.astro-hub-navigation small { color:#8793af; }
+@media (max-width:760px) { .astro-hub-navigation { grid-template-columns:repeat(2,minmax(0,1fr)); } }

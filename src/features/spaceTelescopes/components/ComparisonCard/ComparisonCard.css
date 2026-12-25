@@ -1,0 +1,27 @@
+.comparison-card { --accent:#78aaff; position:relative; background:#0b1022; border:1px solid rgba(158,179,221,.16); padding:1.5rem; }
+.comparison-card::before { content:""; position:absolute; top:-1px; left:-1px; width:72px; height:3px; background:var(--accent); }
+.comparison-card__header { display:flex; justify-content:space-between; align-items:flex-end; gap:1rem; flex-wrap:wrap; margin-bottom:1rem; }
+.comparison-card__category { margin:0; color:var(--accent); font:700 .66rem "SFMono-Regular",Consolas,monospace; text-transform:uppercase; letter-spacing:.12em; }
+.comparison-card h3 { margin:.35rem 0 .2rem; font-size:clamp(1.4rem,2.6vw,2rem); letter-spacing:-.02em; }
+.comparison-card__target { margin:0; color:#8996b2; font-size:.82rem; }
+.comparison-card__versus { display:flex; flex-wrap:wrap; align-items:baseline; gap:.35rem; margin:0 0 .9rem; font-size:.86rem; }
+.comparison-card__versus span { color:#fff; font-weight:700; }
+.comparison-card__versus em { color:#8996b2; font-style:normal; }
+.comparison-card__versus b { color:var(--accent); margin:0 .5rem; font-family:"SFMono-Regular",Consolas,monospace; }
+.comparison-card__viewer { margin-bottom:1.2rem; }
+.comparison-card__summary { color:#e3eaf8; font-size:1.02rem; line-height:1.65; margin:0 0 1.2rem; }
+.comparison-card.is-kids .comparison-card__summary { font-size:1.18rem; color:#fff3dd; }
+.comparison-card__columns { display:grid; grid-template-columns:1.2fr 1fr; gap:1rem; }
+.comparison-card__columns section { border-top:1px solid #1d2640; padding-top:.8rem; }
+.comparison-card__columns h4 { margin:0 0 .6rem; color:var(--accent); font:700 .68rem "SFMono-Regular",Consolas,monospace; text-transform:uppercase; letter-spacing:.12em; }
+.comparison-card__columns ul { margin:0; padding:0; list-style:none; display:grid; gap:.5rem; }
+.comparison-card__columns li { position:relative; padding-left:1.3rem; color:#b8c4dc; line-height:1.55; font-size:.9rem; }
+.comparison-card__columns li::before { content:"✦"; position:absolute; left:0; top:.05rem; color:var(--accent); font-size:.72rem; }
+.comparison-card.is-kids .comparison-card__columns li, .comparison-card.is-kids .comparison-card__benefit p { font-size:1rem; color:#ffe7c2; }
+.comparison-card__benefit p { margin:0; color:#b8c4dc; line-height:1.6; font-size:.9rem; }
+.comparison-card__credit { margin:1.1rem 0 0; color:#65718d; font-size:.7rem; }
+.comparison-card__credit a { color:#8996b2; }
+.comparison-card__fallback { display:grid; justify-items:center; gap:.5rem; text-align:center; border:1px dashed #405681; padding:2.5rem 1rem; color:#aebbd5; }
+.comparison-card__fallback span { font-size:2rem; }
+.comparison-card__fallback a { color:var(--accent); font-weight:700; }
+@media (max-width:760px) { .comparison-card { padding:1.1rem; } .comparison-card__columns { grid-template-columns:1fr; } }

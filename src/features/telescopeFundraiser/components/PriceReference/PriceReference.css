@@ -1,0 +1,13 @@
+.price-ref { display:grid; gap:.45rem; padding:.7rem .85rem; border:1px solid rgba(255,216,138,.28); border-radius:12px; background:rgba(255,216,138,.04); }
+.price-ref h3 { margin:0; font-size:.7rem; text-transform:uppercase; letter-spacing:.1em; color:#ffd88a; }
+.price-ref__main { margin:0; color:#dbe4f5; font-size:.86rem; line-height:1.5; }
+.price-ref__main span { color:#ffd88a; font-weight:800; }
+.price-ref__main small { color:#8996b2; }
+.price-ref a { color:#78aaff; font-weight:700; text-decoration:none; }
+.price-ref a:hover { text-decoration:underline; }
+.price-ref a:focus-visible, .price-ref summary:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+.price-ref__compare summary { cursor:pointer; color:#9eb8df; font-size:.78rem; font-weight:700; }
+.price-ref__compare ul { list-style:none; margin:.45rem 0 0; padding:0; display:grid; gap:.3rem; }
+.price-ref__compare li { display:grid; grid-template-columns:minmax(0,1fr) auto auto; gap:.6rem; align-items:center; font-size:.8rem; color:#c6d1e6; }
+.price-ref__compare li strong { color:#ffd88a; }
+.price-ref__disclaimer { margin:0; color:#65718d; font-size:.7rem; }

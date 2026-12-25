@@ -1,0 +1,6 @@
+.my-sky-boundary { display:grid; grid-template-columns:auto 1fr auto; gap:1rem; align-items:center; margin:1rem 0; padding:1rem 1.1rem; border:1px solid rgba(255,180,167,.35); background:rgba(40,14,18,.55); border-radius:10px; color:#ffd9d1; }
+.my-sky-boundary--compact { margin:.5rem 0; padding:.7rem .9rem; }
+.my-sky-boundary__glyph { font-size:1.4rem; color:#d5a84b; }
+.my-sky-boundary p { margin:.2rem 0 0; color:#e7b9b0; font-size:.88rem; }
+.my-sky-boundary button { min-height:40px; padding:0 1rem; border:1px solid #d5a84b; background:transparent; color:#f1d189; border-radius:6px; }
+@media (max-width:600px){ .my-sky-boundary { grid-template-columns:1fr; } }

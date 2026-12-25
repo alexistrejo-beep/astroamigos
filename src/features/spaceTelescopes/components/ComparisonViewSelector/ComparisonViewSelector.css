@@ -1,0 +1,8 @@
+.comparison-view-selector { display:inline-flex; flex-wrap:wrap; border:1px solid #293451; background:#070b19; }
+.comparison-view-selector button { border:0; border-right:1px solid #293451; background:transparent; color:#aebbd5; padding:.55rem .85rem; font-size:.76rem; font-weight:700; cursor:pointer; transition:background .15s ease, color .15s ease; }
+.comparison-view-selector button:last-child { border-right:0; }
+.comparison-view-selector button span { color:var(--accent,#78aaff); margin-right:.2rem; }
+.comparison-view-selector button:hover { color:#fff; background:#0e1530; }
+.comparison-view-selector button.is-active { background:var(--accent,#78aaff); color:#061022; }
+.comparison-view-selector button.is-active span { color:#061022; }
+.comparison-view-selector button:focus-visible { outline:2px solid #fff; outline-offset:-2px; }

@@ -1,0 +1,15 @@
+.photo-edit { display:grid; gap:.35rem; border:1px solid color-mix(in srgb,var(--accent,#78aaff) 40%,#293451); background:#080d1d; padding:.9rem; }
+.photo-edit > label { color:#8996b2; font-size:.66rem; text-transform:uppercase; letter-spacing:.08em; margin-top:.3rem; }
+.photo-edit input:not([type="checkbox"]), .photo-edit textarea, .photo-edit select { box-sizing:border-box; width:100%; border:1px solid #293451; background:#050816; color:#fff; padding:.5rem .6rem; font:inherit; font-size:.85rem; }
+.photo-edit input:focus, .photo-edit textarea:focus, .photo-edit select:focus { outline:none; border-color:var(--accent,#78aaff); }
+.photo-edit textarea { resize:vertical; }
+.photo-edit__row { display:flex; flex-wrap:wrap; align-items:flex-end; gap:1rem; margin-top:.4rem; }
+.photo-edit__inline { display:grid; gap:.25rem; color:#8996b2; font-size:.66rem; text-transform:uppercase; letter-spacing:.08em; }
+.photo-edit__inline select { width:auto; }
+.photo-edit__check { display:inline-flex; align-items:center; gap:.4rem; color:#f2c14e; font-size:.82rem; font-weight:700; cursor:pointer; padding-bottom:.4rem; }
+.photo-edit__check input { accent-color:#f2c14e; }
+.photo-edit__error { margin:.2rem 0 0; color:#ffb4a8; font-size:.78rem; }
+.photo-edit__actions { display:flex; gap:.5rem; margin-top:.5rem; }
+.photo-edit__actions button { border:1px solid var(--accent,#78aaff); background:var(--accent,#78aaff); color:#061022; padding:.5rem .9rem; font-weight:800; font-size:.78rem; cursor:pointer; }
+.photo-edit__actions button.is-secondary { background:transparent; color:#aebbd5; border-color:#405681; }
+.photo-edit__actions button:disabled { opacity:.6; cursor:wait; }

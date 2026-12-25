@@ -1,0 +1,5 @@
+.glyph { display: block; overflow: visible; pointer-events: none; }
+.glyph--star, .glyph--planet, .glyph--jupiter { animation: glyph-twinkle 3.2s ease-in-out infinite; }
+.glyph--planet, .glyph--jupiter { animation-duration: 6s; }
+@keyframes glyph-twinkle { 50% { opacity: 0.78; transform: scale(0.94); } }
+@media (prefers-reduced-motion: reduce) { .glyph { animation: none !important; } }

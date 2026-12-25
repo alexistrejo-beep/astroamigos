@@ -1,0 +1,16 @@
+.curiosity-trigger {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: end;
+  padding: 3.5rem 0;
+  border-top: 1px solid rgba(158, 179, 221, .15);
+}
+.curiosity-trigger h2 { margin: .35rem 0 0; font-size: clamp(2rem, 4vw, 3.8rem); }
+.curiosity-trigger__card { border-left: 2px solid #78aaff; background: #0b1022; padding: 1.25rem 1.35rem; }
+.curiosity-trigger__card > span { color: #78aaff; font: 700 .66rem "SFMono-Regular", Consolas, monospace; text-transform: uppercase; letter-spacing: .1em; }
+.curiosity-trigger__card p { color: #dce6f7; font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; }
+.curiosity-trigger__card div { display: flex; gap: .5rem; }
+.curiosity-trigger__card button { border: 1px solid #293451; background: transparent; color: #aebbd5; padding: .55rem .7rem; font-size: .72rem; }
+.curiosity-trigger__card button:last-child { color: #78aaff; border-color: #526da1; }
+@media (max-width: 760px) { .curiosity-trigger { grid-template-columns: 1fr; } }

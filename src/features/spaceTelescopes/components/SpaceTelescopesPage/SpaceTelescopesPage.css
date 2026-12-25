@@ -1,0 +1,9 @@
+.space-telescopes__header { position:relative; margin-bottom:2.5rem; }
+.space-telescopes__header::after { content:""; position:absolute; right:0; top:-1rem; width:min(380px,45%); aspect-ratio:1; pointer-events:none; background:radial-gradient(circle,rgba(242,193,78,.12),rgba(184,156,255,.08) 40%,transparent 70%); filter:blur(10px); z-index:-1; }
+.space-telescopes__header h1 { margin:.2rem 0 .55rem; font-size:clamp(3rem,7vw,6.2rem); letter-spacing:-.055em; line-height:.9; }
+.space-telescopes__intro { color:#9baac7; max-width:640px; line-height:1.6; margin:0 0 1.5rem; }
+.space-telescopes.is-kids .space-telescopes__intro { color:#ffe7c2; font-size:1.1rem; }
+.space-telescopes__grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; align-items:stretch; }
+.space-telescopes__note { margin-top:1.5rem; color:#65718d; font-size:.72rem; }
+@media (max-width:1080px) { .space-telescopes__grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:700px) { .space-telescopes__grid { grid-template-columns:1fr; } }

@@ -1,0 +1,4 @@
+.avatar { display: block; flex-shrink: 0; }
+.avatar__lamp { filter: drop-shadow(0 0 3px #ff4d4d); animation: avatar-lamp 2.4s ease-in-out infinite; }
+@keyframes avatar-lamp { 50% { opacity: 0.55; } }
+@media (prefers-reduced-motion: reduce) { .avatar__lamp { animation: none; } }

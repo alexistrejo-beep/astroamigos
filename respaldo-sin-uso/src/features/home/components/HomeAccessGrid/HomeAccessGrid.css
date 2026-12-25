@@ -1,0 +1,24 @@
+.home-access { padding: 4.5rem 0 3.5rem; border-top: 1px solid rgba(158, 179, 221, .15); }
+.home-access__heading h2 { margin: .25rem 0 1.5rem; font-size: clamp(2rem, 4vw, 3.7rem); }
+.home-access__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; }
+.home-access__grid button {
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  border: 1px solid #293451;
+  background: #0b1022;
+  color: #edf4ff;
+  padding: 1.25rem;
+  transition: border-color .2s, transform .2s, background .2s;
+}
+.home-access__grid button:hover { border-color: #6583bd; background: #0e1630; transform: translateY(-3px); }
+.home-access__index { color: #65718d; font-size: .68rem; }
+.home-access__icon { color: #78aaff; font-size: 2.5rem; line-height: 1; margin: 1.2rem 0 .25rem; }
+.home-access__grid strong { font-size: 1.15rem; margin: 1.6rem 0 .55rem; }
+.home-access__grid button > span:not(.home-access__index):not(.home-access__icon) { color: #8996b2; line-height: 1.5; font-size: .82rem; }
+.home-access__grid b { margin-top: auto; color: #78aaff; font: 700 .66rem "SFMono-Regular", Consolas, monospace; text-transform: uppercase; letter-spacing: .1em; }
+
+@media (max-width: 980px) { .home-access__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .home-access__grid { grid-template-columns: 1fr; } }

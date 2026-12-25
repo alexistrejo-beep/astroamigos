@@ -1,0 +1,8 @@
+.photo-filters { display: grid; grid-template-columns: minmax(220px, 380px) 1fr; gap: 1.5rem; align-items: center; margin: 2.5rem 0 2rem; }
+.search-box { display: flex; align-items: center; gap: .65rem; border-bottom: 1px solid #36415f; color: #78aaff; }
+.search-box input { width: 100%; border: 0; outline: 0; background: transparent; color: #fff; padding: .8rem 0; }
+.search-box input::placeholder { color: #65718d; }
+.category-tabs { display: flex; justify-content: flex-end; gap: .35rem; flex-wrap: wrap; }
+.category-tabs button { border: 1px solid transparent; background: transparent; color: #8996b2; padding: .55rem .7rem; font-size: .75rem; }
+.category-tabs button.active { color: #fff; border-color: #3d527e; background: #11182e; }
+@media (max-width: 800px) { .photo-filters { grid-template-columns: 1fr; } .category-tabs { justify-content: flex-start; } }

@@ -1,0 +1,56 @@
+.mission-panel {
+  border: 1px solid rgba(160, 181, 224, 0.16);
+  border-radius: 16px;
+  background: rgba(10, 15, 36, 0.85);
+  padding: 1rem;
+  display: grid;
+  gap: 0.9rem;
+}
+.mission-panel__modes { display: grid; grid-template-columns: 1fr 1fr; background: rgba(0, 0, 0, 0.3); border-radius: 10px; padding: 3px; }
+.mission-panel__modes button { border: 0; border-radius: 8px; background: transparent; color: #8793af; padding: 0.5rem; font-size: 0.84rem; }
+.mission-panel__modes button.active { background: #1a2a57; color: #fff; }
+.mission-panel__body h2 { margin: 0.15rem 0 0.5rem; font-size: 1.3rem; line-height: 1.2; }
+.mission-panel__count { margin: 0; color: #78aaff; font-size: 0.7rem; letter-spacing: 0.14em; }
+.mission-panel__how { margin: 0; color: #9baac7; font-size: 0.88rem; line-height: 1.5; }
+.mission-panel__hint {
+  margin-top: 0.8rem;
+  border-left: 3px solid #ffcf5a;
+  background: rgba(255, 207, 90, 0.07);
+  border-radius: 0 10px 10px 0;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.86rem;
+}
+.mission-panel__hint strong { color: #ffcf5a; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; }
+.mission-panel__hint p { margin: 0.35rem 0 0; color: #e6ecfb; line-height: 1.45; }
+.mission-panel__hint small { display: block; margin-top: 0.4rem; color: #a59466; }
+.mission-panel__actions { display: flex; gap: 0.5rem; margin-top: 0.9rem; flex-wrap: wrap; }
+.mission-panel__actions button, .mission-panel__done button {
+  border: 1px solid rgba(120, 170, 255, 0.45);
+  background: rgba(120, 170, 255, 0.12);
+  color: #dbe6ff;
+  border-radius: 9px;
+  padding: 0.5rem 0.8rem;
+  font-size: 0.84rem;
+}
+.mission-panel__actions button.ghost { background: transparent; border-color: rgba(160, 181, 224, 0.2); color: #8793af; }
+.mission-panel__actions button:disabled { opacity: 0.55; cursor: default; }
+.mission-panel__done h2 { color: #6ef0b0; }
+.mission-panel__done p { color: #9baac7; font-size: 0.9rem; }
+.mission-panel__stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin: 0; background: rgba(160, 181, 224, 0.12); border-radius: 10px; overflow: hidden; }
+.mission-panel__stats div { background: #0a0f24; padding: 0.55rem 0.7rem; }
+
+.mission-panel__stats dt { font-size: 0.6rem; color: #65718d; letter-spacing: 0.14em; }
+.mission-panel__stats dd { margin: 0.15rem 0 0; font-size: 0.95rem; color: #fff; }
+.mission-panel__next { margin: 0; color: #65718d; font-size: 0.78rem; }
+.mission-panel__next b { color: #9baac7; }
+.mission-panel__bar { height: 4px; border-radius: 4px; background: rgba(160, 181, 224, 0.12); margin: 0.45rem 0 0.2rem; overflow: hidden; }
+.mission-panel__bar span { display: block; height: 100%; background: linear-gradient(90deg, #78aaff, #6ef0b0); transition: width 0.4s; }
+.mission-panel__round { display: inline-block; margin-right: 0.45rem; vertical-align: middle; font-size: 0.6rem; letter-spacing: 0.12em; color: #050816; background: #ffcf5a; border-radius: 4px; padding: 2px 5px; }
+.mission-panel__targets { list-style: none; margin: 0.6rem 0; padding: 0; display: grid; gap: 0.3rem; }
+.mission-panel__targets li { display: flex; gap: 0.5rem; font-size: 0.88rem; color: #dbe6ff; }
+.mission-panel__targets li > span:first-child { color: #65718d; width: 1rem; }
+.mission-panel__targets li.done { color: #6ef0b0; }
+.mission-panel__targets li.done > span:first-child { color: #6ef0b0; }
+.mission-panel__body > .mission-panel__how + .mission-panel__how { margin-top: 0.5rem; }
+.mission-panel__assist { margin: 0.7rem 0 0; font-size: 0.8rem; color: #ffe3a1; }
+.mission-panel__stats dd { font-size: 0.85rem; }

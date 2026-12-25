@@ -1,0 +1,46 @@
+.my-sky-page { max-width:1180px; margin:0 auto; }
+.my-sky-page__header { margin-bottom:1.25rem; }
+.my-sky-page__header h1 { margin:.15rem 0; }
+
+/* Cajitas de Mi cielo: cada bloque en una tarjeta cómoda y legible */
+.my-sky-page { display: grid; gap: 1.1rem; }
+.my-sky-page__header { margin-bottom: 0; }
+.my-sky-box { scroll-margin-top: 140px; min-width: 0; }
+.my-sky-box > .sky-location-bar,
+.my-sky-box > .right-now,
+.my-sky-box > .mini-stellarium,
+.my-sky-box > .sky-events {
+  margin: 0;
+  border: 1px solid rgba(158, 179, 221, .2);
+  border-radius: 20px;
+  background:
+    radial-gradient(70% 90% at 0% 0%, rgba(120, 170, 255, .08), transparent 60%),
+    linear-gradient(155deg, #121a31, #090e1f 75%);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .24), inset 0 1px rgba(255, 255, 255, .03);
+}
+.my-sky-box > .sky-location-bar { padding: 1.1rem 1.25rem; }
+.my-sky-box > .sky-events { padding: 1.25rem; }
+.my-sky-box .sky-location-bar select,
+.my-sky-box .sky-location-bar input,
+.my-sky-box .sky-location-bar fieldset button,
+.my-sky-box .sky-location-bar__add,
+.my-sky-box .sky-location-bar__form button,
+.my-sky-box .sky-events select,
+.my-sky-box .right-now header button { border-radius: 11px; }
+.my-sky-box .right-now__clock { border-radius: 14px; }
+.my-sky-box .right-now__grid article {
+  border-radius: 14px;
+  background: linear-gradient(160deg, rgba(22, 34, 64, .7), rgba(10, 16, 34, .7));
+  transition: border-color .2s ease, transform .2s ease;
+}
+.my-sky-box .right-now__grid article:hover { border-color: rgba(120, 170, 255, .4); transform: translateY(-2px); }
+.my-sky-box .right-now__grid h3 { font-size: 1rem; }
+.my-sky-box .right-now__meta dd,
+.my-sky-box .sky-events time { font-variant-numeric: tabular-nums; }
+.my-sky-box .sky-events li { padding: 1rem; margin-bottom: .6rem; border: 1px solid rgba(130, 178, 255, .14); border-radius: 14px; background: rgba(14, 22, 44, .55); }
+.my-sky-box .mini-stellarium__panel { min-width: 0; }
+.mini-stellarium__panel { scroll-margin-top: 140px; }
+@media (prefers-reduced-motion: reduce) {
+  .my-sky-box .right-now__grid article { transition: none; }
+  .my-sky-box .right-now__grid article:hover { transform: none; }
+}

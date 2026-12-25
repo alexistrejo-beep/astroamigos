@@ -1,0 +1,13 @@
+.fundraiser-status { display:grid; justify-items:center; gap:.7rem; padding:1.6rem 1rem; text-align:center; }
+.fundraiser-status p { margin:0; max-width:46ch; line-height:1.55; }
+.fundraiser-status button { border:1px solid #405681; border-radius:999px; background:transparent; color:#dbe4f5; padding:.5rem 1rem; font-weight:700; cursor:pointer; }
+.fundraiser-status button.is-primary { border-color:transparent; background:linear-gradient(135deg,#ffd88a,#ffb36b); color:#1a1205; }
+.fundraiser-status button:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+.fundraiser-status__actions { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; }
+.fundraiser-status__orbit { width:2.2rem; height:2.2rem; border:2px solid rgba(120,170,255,.2); border-top-color:#78aaff; border-radius:50%; animation:fs-spin 1s linear infinite; }
+.fundraiser-status__skeletons { display:grid; grid-template-columns:repeat(3,1fr); gap:.6rem; width:min(560px,100%); }
+.fundraiser-status__skeletons i { height:84px; border-radius:12px; background:linear-gradient(90deg,#0e1424 0%,#18213a 50%,#0e1424 100%); background-size:200% 100%; animation:fs-shine 1.4s ease-in-out infinite; }
+@keyframes fs-spin { to { transform:rotate(360deg); } }
+@keyframes fs-shine { to { background-position:-200% 0; } }
+@media (max-width:520px) { .fundraiser-status__skeletons { grid-template-columns:1fr; } }
+@media (prefers-reduced-motion:reduce) { .fundraiser-status__orbit, .fundraiser-status__skeletons i { animation:none; } }

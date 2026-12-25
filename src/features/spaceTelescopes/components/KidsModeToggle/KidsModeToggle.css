@@ -1,0 +1,11 @@
+.kids-toggle { display:grid; gap:.55rem; }
+.kids-toggle__label { color:#8996b2; text-transform:uppercase; letter-spacing:.16em; font:700 .66rem "SFMono-Regular",Consolas,monospace; }
+.kids-toggle__track { position:relative; display:grid; grid-template-columns:1fr 1fr; border:1px solid #405681; background:#070b19; padding:4px; border-radius:999px; max-width:520px; }
+.kids-toggle__thumb { position:absolute; top:4px; bottom:4px; left:4px; width:calc(50% - 4px); border-radius:999px; background:linear-gradient(135deg,#78aaff,#9fc0ff); box-shadow:0 0 24px rgba(120,170,255,.35); transition:transform .3s cubic-bezier(.4,1.4,.6,1), background .3s ease; }
+.kids-toggle__thumb.is-kids { transform:translateX(100%); background:linear-gradient(135deg,#ffb86b,#ffd98a); box-shadow:0 0 24px rgba(255,184,107,.35); }
+.kids-toggle__track button { position:relative; z-index:1; border:0; background:transparent; color:#aebbd5; padding:.75rem 1rem; border-radius:999px; font-size:.9rem; font-weight:700; cursor:pointer; transition:color .2s ease; white-space:nowrap; }
+.kids-toggle__track button.is-active { color:#061022; }
+.kids-toggle__track button:focus-visible { outline:2px solid #fff; outline-offset:2px; }
+.kids-toggle--compact .kids-toggle__track button { padding:.5rem .8rem; font-size:.78rem; }
+@media (max-width:520px) { .kids-toggle__track button { font-size:.76rem; padding:.65rem .5rem; white-space:normal; } }
+@media (prefers-reduced-motion:reduce) { .kids-toggle__thumb { transition:none; } }

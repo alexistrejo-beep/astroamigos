@@ -1,0 +1,44 @@
+.sky-hud { display:grid; gap:.75rem; align-content:start; }
+.sky-hud section { border:1px solid rgba(130,178,255,.18); background:rgba(10,20,42,.78); padding:.85rem .95rem; border-radius:10px; }
+.sky-hud h3 { margin:0 0 .45rem; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:#d5a84b; }
+.sky-hud h4 { margin:0 0 .3rem; font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; color:#7f8bab; }
+.sky-hud__place { margin:0 0 .5rem; font-weight:700; }
+.sky-hud dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.4rem .75rem; margin:0; }
+.sky-hud dt { font-size:.66rem; letter-spacing:.08em; text-transform:uppercase; color:#7f8bab; }
+.sky-hud dd { margin:.1rem 0 0; font-size:.86rem; color:#dce8ff; overflow-wrap:anywhere; }
+.sky-hud__wide { grid-column:1/-1; }
+.sky-hud__live,.sky-hud__manual { margin-left:.35rem; padding:.05rem .35rem; border-radius:4px; font-size:.6rem; letter-spacing:.08em; }
+.sky-hud__live { background:rgba(143,227,180,.16); color:#8fe3b4; }
+.sky-hud__manual { background:rgba(213,168,75,.18); color:#f1d189; }
+.sky-hud__note { margin:.6rem 0 0; font-size:.8rem; color:#f1d189; }
+.sky-hud__compass { display:flex; gap:.8rem; align-items:center; margin-bottom:.5rem; }
+.sky-hud__compass div { display:grid; gap:.1rem; font-size:.84rem; color:#9eb8df; }
+.sky-hud__compass strong { font-size:1.6rem; color:#f1d189; line-height:1; }
+.sky-hud__rose { position:relative; width:54px; height:54px; flex:none; border-radius:50%; border:1px solid rgba(213,168,75,.55); background:radial-gradient(circle, rgba(213,168,75,.12), transparent 70%); }
+.sky-hud__rose::before { content:"N"; position:absolute; top:2px; left:50%; transform:translateX(-50%); font-size:.6rem; color:#ff9e9e; font-weight:700; }
+.sky-hud__rose i { position:absolute; left:50%; top:50%; width:2px; height:22px; margin-left:-1px; background:linear-gradient(#f1d189, rgba(241,209,137,.15)); transform-origin:50% 0; transform:rotate(calc(var(--heading) + 180deg)); border-radius:2px; transition:transform .2s ease; }
+.sky-hud__planets { margin:.2rem 0 .65rem; font-size:.84rem; color:#9eb8df; }
+.sky-hud__object { border-top:1px solid rgba(130,178,255,.14); padding-top:.6rem; margin-top:.6rem; }
+.sky-hud__object--empty p { margin:0; font-size:.82rem; color:#7f8bab; }
+.sky-hud__object.is-marked strong { color:#e9bb5a; }
+.sky-hud__object strong { display:flex; gap:.45rem; align-items:baseline; font-size:1rem; }
+.sky-hud__code { font-size:.75rem; padding:.05rem .35rem; border:1px solid rgba(127,240,208,.4); color:#7ff0d0; border-radius:4px; }
+.sky-hud__kind { display:block; margin:.15rem 0 .45rem; font-size:.78rem; color:#9eb8df; }
+.sky-hud__actions { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:.55rem; }
+.sky-hud__actions button { min-height:36px; padding:0 .7rem; border:1px solid #4a6695; background:#172847; color:#eef5ff; border-radius:6px; font-size:.82rem; }
+.sky-hud__actions button.active { background:#d5a84b; border-color:#d5a84b; color:#101629; font-weight:700; }
+.sky-hud__looking-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.4rem; margin-bottom:.35rem; }
+.sky-hud__looking-head h3 { margin:0; }
+.sky-hud__kids { min-height:32px; padding:0 .65rem; border:1px solid rgba(119,215,168,.45); border-radius:99px; background:rgba(20,44,40,.6); color:#c9f3df; font-size:.74rem; font-weight:700; cursor:pointer; transition:background .2s ease, border-color .2s ease; }
+.sky-hud__kids:hover { border-color:#77d7a8; }
+.sky-hud__kids.is-on { background:linear-gradient(135deg,#77d7a8,#5cc2d6); color:#06201a; border-color:transparent; }
+.sky-hud__kids:focus-visible { outline:2px solid #77d7a8; outline-offset:2px; }
+.sky-hud__summary { margin:0 0 .6rem; padding:.55rem .65rem; border-radius:9px; background:rgba(213,168,75,.08); border:1px solid rgba(213,168,75,.22); color:#e6edff; font-size:.86rem; line-height:1.45; }
+.sky-hud__summary b { color:#f1d189; }
+.sky-hud__explain { display:grid; gap:.3rem; margin:.1rem 0 .55rem; padding:.55rem .65rem; border-radius:9px; background:rgba(120,170,255,.07); border:1px solid rgba(120,170,255,.18); }
+.sky-hud__explain p { margin:0; font-size:.84rem; line-height:1.45; color:#dce8ff; }
+.sky-hud__explain.is-kids { background:rgba(18,44,40,.5); border:1px dashed rgba(119,215,168,.5); }
+.sky-hud__where-to { font-weight:700; color:#f1f5ff !important; }
+.sky-hud__tip { color:#bad5ff !important; }
+.sky-hud section { border-radius:14px; }
+@media (prefers-reduced-motion: reduce) { .sky-hud__kids, .sky-hud__rose i { transition:none; } }
